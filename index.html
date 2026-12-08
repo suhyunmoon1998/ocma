@@ -1,2438 +1,609 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="OCMA Martial Arts in Irvine, CA. Build confidence, discipline, and real-world skills through martial arts training for children and adults." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Martial Arts Classes in Irvine, CA | OCMA</title>
+    <meta name="description" content="OCMA offers martial arts classes for children and adults in Irvine, CA. View the temporary class schedule and book a trial lesson today." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.ocmaatamartialarts.com/" />
+    <link rel="icon" href="/assets/branding/ocma.png" />
+    <link rel="preload" as="image" href="/assets/photos/hero.webp" type="image/webp" fetchpriority="high" />
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="OCMA Martial Arts" />
-    <meta property="og:title" content="OCMA Martial Arts | Train Fearless" />
-    <meta property="og:description" content="Confidence-first martial arts training for children and adults in Irvine, California." />
+    <meta property="og:title" content="Martial Arts Classes in Irvine, CA | OCMA" />
+    <meta property="og:description" content="Confidence-focused martial arts training for children and adults in Irvine, California." />
     <meta property="og:url" content="https://www.ocmaatamartialarts.com/" />
-    <meta property="og:image" content="https://www.ocmaatamartialarts.com/assets/photos/ocma-share.jpg?v=20261003" />
+    <meta property="og:image" content="https://www.ocmaatamartialarts.com/assets/photos/ocma-share.jpg?v=20261208" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="OCMA martial arts instructor standing upright in front of the OCMA logo" />
+    <meta property="og:image:alt" content="OCMA martial arts instructor in front of the OCMA logo" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="OCMA Martial Arts | Train Fearless" />
-    <meta name="twitter:description" content="Confidence-first martial arts training for children and adults in Irvine, California." />
-    <meta name="twitter:image" content="https://www.ocmaatamartialarts.com/assets/photos/ocma-share.jpg?v=20261003" />
-    <title>OCMA Martial Arts | Train Fearless</title>
+    <meta name="twitter:title" content="Martial Arts Classes in Irvine, CA | OCMA" />
+    <meta name="twitter:description" content="Confidence-focused martial arts training for children and adults in Irvine, California." />
+    <meta name="twitter:image" content="https://www.ocmaatamartialarts.com/assets/photos/ocma-share.jpg?v=20261208" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["SportsActivityLocation", "LocalBusiness"],
+        "name": "OCMA Martial Arts",
+        "url": "https://www.ocmaatamartialarts.com/",
+        "logo": "https://www.ocmaatamartialarts.com/assets/branding/ocma.png",
+        "image": "https://www.ocmaatamartialarts.com/assets/photos/ocma-share.jpg?v=20261208",
+        "telephone": "+1-949-887-7487",
+        "email": "OCMAIrvine@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4746 Barranca Parkway",
+          "addressLocality": "Irvine",
+          "addressRegion": "CA",
+          "postalCode": "92604",
+          "addressCountry": "US"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Irvine"
+        },
+        "sameAs": ["https://www.facebook.com/ocma.laderaranch/"]
+      }
+    </script>
+
     <style>
+      /* Hallmark v2.0.0 · theme: Sport adapted to OCMA brand red · genre: editorial · job: book · shape: Marquee Hero · draw: bebd88 · redesign: full · material: real OCMA photographs · signature: training photograph beside booking · motion: restrained · copy: tightened under gates 19, 54, 58, 63, 69 · dropped invented 24/7 and 100% metrics under gate 46a */
+      /* Critique: the old page buried the booking action under effects and loaded every large video; this version makes the real class, schedule and form the page structure. */
       :root {
-        --bg: #070707;
-        --bg-soft: #0f0f0f;
-        --line: #1f1f1f;
-        --text: #f6f6f6;
-        --muted: #bcbcbc;
-        --white: #ffffff;
-        --red: #e22121;
+        --color-paper: #f5f5f3;
+        --color-paper-2: #e9e9e6;
+        --color-paper-3: #d9d9d5;
+        --color-ink: #0a101c;
+        --color-ink-2: #171d27;
+        --color-muted: #5b616b;
+        --color-rule: #b9bdc3;
+        --color-rule-strong: #303844;
+        --color-brand: #d71920;
+        --color-brand-dark: #9f0d12;
+        --color-brand-ink: #fffdfd;
+        --color-focus: #0067c5;
+        --color-overlay: rgba(10, 16, 28, 0.7);
+        --color-overlay-strong: rgba(10, 16, 28, 0.9);
+        --color-modal: rgba(0, 0, 0, 0.86);
+        --color-white: #fffdfd;
+        --color-hc-paper: #fdfdfd;
+        --color-hc-ink: #050505;
+        --color-hc-muted: #22242a;
+        --color-hc-rule: #34363b;
+        --font-display: Haettenschweiler, "Arial Narrow Bold", "Arial Narrow", sans-serif;
+        --font-body: Arial, Helvetica, sans-serif;
+        --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        --container: 1180px;
+        --space-1: 0.375rem;
+        --space-2: 0.625rem;
+        --space-3: 0.875rem;
+        --space-4: 1.25rem;
+        --space-5: 1.75rem;
+        --space-6: 2.5rem;
+        --space-7: 4rem;
+        --space-8: 6rem;
+        --radius: 4px;
+        --rule: 1px;
+        --rule-strong: 2px;
       }
 
-      * {
-        box-sizing: border-box;
-      }
-
-      .sr-only {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-      }
-
-      .skip-link {
-        position: absolute;
-        left: 12px;
-        top: -40px;
-        z-index: 100;
-        background: var(--red);
-        color: var(--white);
-        padding: 0.65rem 0.85rem;
-        border-radius: 10px;
-        text-decoration: none;
-        font-weight: 800;
-        letter-spacing: 0.08em;
-      }
-
-      .skip-link:focus {
-        top: 12px;
-      }
-
-      html,
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; overflow-x: clip; }
+      html { scroll-behavior: smooth; scrollbar-color: var(--color-brand) var(--color-ink); }
       body {
-        margin: 0;
-        min-height: 100%;
-        font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Inter', sans-serif;
-        color: var(--text);
-        background:
-          linear-gradient(180deg, rgba(5, 5, 5, 0.78), rgba(5, 5, 5, 0.78)),
-          url('assets/backgrounds/dojo-bg.png') center center / cover no-repeat fixed;
-        scroll-behavior: smooth;
-        perspective: 1600px;
-        perspective-origin: 50% 18%;
-      }
-
-      html {
-        font-size: calc(100% * var(--a11y-scale, 1));
-      }
-
-      html.a11y-high-contrast {
-        --line: #3a3a3a;
-        --muted: #efefef;
-      }
-
-      html.a11y-high-contrast body {
-        filter: contrast(1.1) brightness(1.03);
-      }
-
-      html.a11y-reduce-motion *,
-      html.a11y-reduce-motion *::before,
-      html.a11y-reduce-motion *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-
-      body {
-        position: relative;
-        overflow-x: hidden;
-        background: transparent;
-      }
-
-      .dojo-bg {
-        position: fixed;
-        inset: 0;
-        z-index: 0;
-        pointer-events: none;
-        opacity: 0.38;
-        background-repeat: no-repeat;
-        background-position: center center;
-        background-size: cover;
-        background-image: url('assets/backgrounds/dojo-bg.png');
-        animation: dojoPan 28s ease-in-out infinite alternate;
-        filter: grayscale(1) contrast(1.04) brightness(1.08);
-      }
-
-      .tkd-effect {
-        position: fixed;
-        inset: -8vh -6vw;
-        z-index: 0;
-        pointer-events: none;
-        opacity: 0.16;
-        background-repeat: repeat;
-        background-size: 560px 320px;
-        background-position: 0 0;
-        background-image: url("data:image/svg+xml,%3Csvg width='560' height='320' viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'%3E%3Cg transform='translate(36 44)'%3E%3Cpath d='M70 156c28-6 46-28 55-55 5-15 8-31 7-45-1-13-6-22-16-28-6-3-13-4-20-4-11 1-22 8-29 18-7 10-13 22-17 34-7 21-6 41 3 62 5 13 12 23 17 18z'/%3E%3Cpath d='M70 156c-6-21-4-45 4-68 6-16 16-31 28-43 6-6 14-10 22-11 7 0 13 2 18 6 6 5 9 13 10 22 0 10-3 22-9 35-9 19-22 36-41 47-9 5-19 9-32 12z'/%3E%3Cpath d='M43 165l-20 46h35'/%3E%3Cpath d='M102 154l31 48h-42'/%3E%3Cpath d='M83 124l-21 40 19 10 24-37'/%3E%3Cpath d='M144 65c24-5 48 3 64 22 9 10 14 22 16 35 1 11 0 22-4 33-5 16-15 32-31 42-11 7-25 8-39 4-10-3-18-8-25-16'/%3E%3Cpath d='M169 129c6-13 11-25 20-37 10-15 22-26 36-32'/%3E%3Cpath d='M212 73c-8 2-17 7-25 15-9 9-15 22-20 34-4 12-6 24-4 34'/%3E%3Cpath d='M213 76l-12 13 14 10'/%3E%3Cpath d='M171 137l-31 49 43 1'/%3E%3Cpath d='M230 141l22 47 36-1'/%3E%3Cpath d='M188 49c10-10 21-16 34-18 11-2 23 0 35 8 5 3 9 7 14 11'/%3E%3C/g%3E%3Cg transform='translate(280 42) scale(0.95)'%3E%3Cpath d='M70 156c28-6 46-28 55-55 5-15 8-31 7-45-1-13-6-22-16-28-6-3-13-4-20-4-11 1-22 8-29 18-7 10-13 22-17 34-7 21-6 41 3 62 5 13 12 23 17 18z'/%3E%3Cpath d='M70 156c-6-21-4-45 4-68 6-16 16-31 28-43 6-6 14-10 22-11 7 0 13 2 18 6 6 5 9 13 10 22 0 10-3 22-9 35-9 19-22 36-41 47-9 5-19 9-32 12z'/%3E%3Cpath d='M43 165l-20 46h35'/%3E%3Cpath d='M102 154l31 48h-42'/%3E%3Cpath d='M83 124l-21 40 19 10 24-37'/%3E%3Cpath d='M144 65c24-5 48 3 64 22 9 10 14 22 16 35 1 11 0 22-4 33-5 16-15 32-31 42-11 7-25 8-39 4-10-3-18-8-25-16'/%3E%3Cpath d='M169 129c6-13 11-25 20-37 10-15 22-26 36-32'/%3E%3Cpath d='M212 73c-8 2-17 7-25 15-9 9-15 22-20 34-4 12-6 24-4 34'/%3E%3Cpath d='M213 76l-12 13 14 10'/%3E%3Cpath d='M171 137l-31 49 43 1'/%3E%3Cpath d='M230 141l22 47 36-1'/%3E%3Cpath d='M188 49c10-10 21-16 34-18 11-2 23 0 35 8 5 3 9 7 14 11'/%3E%3C/g%3E%3Cg fill='%23e22121' opacity='0.1'%3E%3Ccircle cx='90' cy='66' r='10'/%3E%3Ccircle cx='400' cy='78' r='10'/%3E%3Ccircle cx='458' cy='182' r='12'/%3E%3C/g%3E%3C/svg%3E");
-        animation: tkdDrift 28s linear infinite;
-        filter: blur(0.1px);
-      }
-
-      .bg-video {
-        display: none;
-      }
-
-      .grain {
-        position: fixed;
-        inset: 0;
-        background-image: linear-gradient(transparent, transparent);
-        pointer-events: none;
-        opacity: 0;
-        z-index: 1;
-      }
-
-      .wrap {
-        max-width: 1140px;
-        margin: 0 auto;
-        padding: 0 1.25rem;
-      }
-
-      .topbar {
-        position: sticky;
-        top: 0;
-        background: rgba(7, 7, 7, 0.88);
-        backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--line);
-        z-index: 20;
-      }
-
-      .topbar-inner {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        min-height: 72px;
-      }
-
-      .brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        text-decoration: none;
-        padding: 0.18rem 0.35rem;
-        border-radius: 12px;
-        background: rgba(0, 0, 0, 0.18);
-        border: 1px solid rgba(255, 255, 255, 0.05);
-      }
-
-      .brand-logo {
-        width: 126px;
-        height: 48px;
-        position: relative;
-        overflow: hidden;
-        border-radius: 12px;
-        background: transparent;
-        border: 0;
-      }
-
-      .brand-logo img {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        display: block;
-      }
-
-      .brand-copy {
-        display: none;
-      }
-
-      .top-nav {
-        display: flex;
-        gap: 1.1rem;
-      }
-
-      .top-nav a {
-        color: var(--text);
-        text-decoration: none;
-        font-size: 0.78rem;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        opacity: 0.85;
-      }
-
-      .top-nav a:hover {
-        opacity: 1;
-        color: var(--red);
-      }
-
-      .mobile-call {
-        display: none;
-      }
-
-      .hero {
-        position: relative;
-        padding: 1.35rem 0 1rem;
-        z-index: 2;
-      }
-
-      .hero-stage {
-        position: relative;
-        min-height: min(62vh, 640px);
-        border-radius: 24px;
-        overflow: hidden;
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        background:
-          radial-gradient(circle at 86% 20%, rgba(255, 255, 255, 0.05), transparent 16%),
-          radial-gradient(circle at 18% 18%, rgba(226, 33, 33, 0.08), transparent 18%),
-          rgba(7, 7, 7, 0.72);
-        box-shadow: 0 28px 90px rgba(0, 0, 0, 0.42);
-      }
-
-      .hero-content {
-        position: relative;
-        z-index: 2;
-        min-height: auto;
-        display: grid;
-        grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.74fr);
-        gap: 1.1rem;
-        align-items: start;
-        padding: clamp(1rem, 2vw, 1.35rem);
-        background:
-          radial-gradient(circle at 86% 20%, rgba(255, 255, 255, 0.06), transparent 15%),
-          radial-gradient(circle at 76% 72%, rgba(226, 33, 33, 0.08), transparent 18%),
-          rgba(7, 7, 7, 0.34);
-        border: 1px solid rgba(255, 255, 255, 0.06);
-        border-radius: 24px;
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03), 0 20px 80px rgba(0, 0, 0, 0.22);
-      }
-
-      .cursor-glow {
-        position: fixed;
-        inset: 0;
-        pointer-events: none;
-        z-index: 3;
-        background: radial-gradient(circle 220px at var(--mx, 50%) var(--my, 30%), rgba(226, 33, 33, 0.18), transparent 58%);
-        mix-blend-mode: screen;
-        opacity: 0.9;
-        transition: background-position 0.08s linear;
-      }
-
-      .hero-content::before,
-      .hero-content::after {
-        content: '';
-        position: absolute;
-        pointer-events: none;
-        z-index: 0;
-        border-radius: 999px;
-        background: radial-gradient(circle, rgba(226, 33, 33, 0.2) 0%, rgba(226, 33, 33, 0) 70%);
-        filter: blur(8px);
-      }
-
-      .hero-content:hover::before,
-      .hero-content:hover::after {
-        opacity: 0.42;
-      }
-
-      .hero-content::before {
-        width: 240px;
-        height: 240px;
-        top: -60px;
-        right: 18%;
-        opacity: 0.32;
-        animation: orbFloat 10s ease-in-out infinite;
-        transform: translateX(var(--tx, 0px)) translateY(var(--ty, 0px));
-      }
-
-      .hero-content::after {
-        width: 180px;
-        height: 180px;
-        bottom: -42px;
-        left: 10%;
-        opacity: 0.22;
-        animation: orbFloat 14s ease-in-out infinite reverse;
-        transform: translateX(calc(var(--tx, 0px) * -0.6)) translateY(calc(var(--ty, 0px) * -0.6));
-      }
-
-      .hero-video-card {
-        display: none;
-      }
-
-      .eyebrow {
-        display: inline-block;
-        text-transform: uppercase;
-        letter-spacing: 0.22em;
-        font-size: 0.74rem;
-        color: var(--muted);
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        padding: 0.33rem 0.8rem;
-      }
-
-      .hero h1 {
-        margin: 0.5rem 0 0.55rem;
-        font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Inter', sans-serif;
-        font-size: clamp(2.1rem, 6.1vw, 4.45rem);
-        line-height: 0.95;
-        text-transform: uppercase;
-        letter-spacing: -0.05em;
-        max-width: 11ch;
-      }
-
-      .hero h1 span {
-        display: block;
-        color: var(--white);
-      }
-
-      .hero h1 .accent {
-        color: var(--red);
-      }
-
-      .hero p {
-        margin: 0.7rem 0;
-        color: var(--muted);
-        max-width: 44ch;
+        background: var(--color-paper);
+        color: var(--color-ink);
+        font-family: var(--font-body);
+        font-size: 1rem;
         line-height: 1.6;
+        text-rendering: optimizeLegibility;
       }
-
-      .hero-subcopy {
-        margin-top: 0.1rem;
-        max-width: 40ch;
-        color: rgba(255, 255, 255, 0.78);
-      }
-
-      .hero-actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.75rem;
-        margin-top: 0.95rem;
-      }
-
-      .hero-trust {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-top: 0.9rem;
-      }
-
-      .hero-trust span {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-        padding: 0.38rem 0.62rem;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 999px;
-        background: rgba(0, 0, 0, 0.26);
-        color: rgba(255, 255, 255, 0.82);
-        font-size: 0.66rem;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        animation: badgeFloat 7s ease-in-out infinite;
-      }
-
-      .hero-trust span:nth-child(2) {
-        animation-delay: -1.5s;
-      }
-
-      .hero-trust span:nth-child(3) {
-        animation-delay: -3s;
-      }
-
-      .btn {
-        display: inline-block;
-        text-decoration: none;
-        font-weight: 800;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        border-radius: 999px;
-        padding: 0.85rem 1rem;
-        font-size: 0.74rem;
-      }
-
-      .btn.primary {
-        background: var(--red);
-        color: var(--white);
-      }
-
-      .btn.secondary {
-        border: 1px solid var(--line);
-        color: var(--text);
-        margin-left: 0.6rem;
-      }
-
-      .hero-card {
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        background: linear-gradient(170deg, #101010, #090909);
-        padding: 1rem;
-        display: grid;
-        gap: 0.9rem;
-        align-content: start;
-      }
-
-      .hero-copy {
-        align-self: start;
-        max-width: 640px;
-        padding-top: 0.1rem;
-        position: relative;
-        z-index: 1;
-        transform: translateX(calc(var(--tx, 0px) * 0.25)) translateY(calc(var(--ty, 0px) * 0.18));
-      }
-
-      .hero-copy h1 {
-        text-shadow: 0 8px 40px rgba(0, 0, 0, 0.55);
-      }
-
-      .hero-copy p {
-        color: rgba(246, 246, 246, 0.84);
-        text-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
-      }
-
-      .hero-panel {
-        align-self: start;
-        justify-self: end;
-        width: min(100%, 430px);
-        margin-top: 0.15rem;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: rgba(10, 10, 10, 0.74);
-        backdrop-filter: blur(14px);
-        border-radius: 18px;
-        padding: 1.1rem;
-        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
-        position: relative;
-        z-index: 1;
-        transform: translateX(calc(var(--tx, 0px) * -0.18)) translateY(calc(var(--ty, 0px) * -0.12));
-      }
-
-      .hero-panel h3 {
+      body.modal-open { overflow: hidden; }
+      ::selection { background: var(--color-brand); color: var(--color-brand-ink); }
+      img, video, iframe { display: block; max-width: 100%; }
+      button, input, select { font: inherit; }
+      a { color: inherit; }
+      h1, h2, h3 {
         margin: 0;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        font-size: 1.18rem;
-      }
-
-      .hero-panel h3 .accent {
-        color: var(--red);
-      }
-
-      .hero-panel p {
-        margin: 0.6rem 0 0.8rem;
-        color: rgba(255, 255, 255, 0.75);
-        line-height: 1.55;
-      }
-
-      .hero-panel .lead-form {
-        background: rgba(5, 5, 5, 0.72);
-      }
-
-      .hero-badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        margin-top: 0.85rem;
-        background: rgba(0, 0, 0, 0.45);
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        color: var(--white);
-        border-radius: 999px;
-        padding: 0.5rem 0.8rem;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        font-size: 0.72rem;
-      }
-
-      .lead-form {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        background: #0a0a0a;
-        padding: 0.9rem;
-      }
-
-      .lead-form h4 {
-        margin: 0 0 0.65rem;
-        font-size: 0.82rem;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-      }
-
-      .hero-panel h3 {
-        margin: 0;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-      }
-
-      .lead-form .row {
-        display: grid;
-        gap: 0.55rem;
-      }
-
-      .lead-form input,
-      .lead-form select {
-        border: 1px solid var(--line);
-        background: #050505;
-        color: var(--text);
-        padding: 0.72rem 0.8rem;
-        border-radius: 9px;
-        width: 100%;
-      }
-
-      .lead-form button {
-        border: 0;
-        border-radius: 10px;
-        padding: 0.9rem;
-        background: var(--red);
-        color: var(--white);
-        font-weight: 800;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-      }
-
-      section {
-        padding: 2rem 0;
-        border-top: 1px solid var(--line);
-        position: relative;
-        z-index: 2;
-        transform-style: preserve-3d;
-        will-change: transform, opacity, filter;
-      }
-
-      section.is-3d {
-        transition:
-          transform 0.08s linear,
-          opacity 0.08s linear,
-          filter 0.08s linear;
-        transform-origin: center top;
-      }
-
-      .section-title {
-        margin: 0;
-        font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Inter', sans-serif;
-        text-transform: uppercase;
-        letter-spacing: -0.03em;
-        font-size: clamp(1.4rem, 3vw, 2.2rem);
-        display: inline-flex;
-        align-items: center;
-        gap: 0.55rem;
-      }
-
-      .section-title .accent {
-        color: var(--red);
-      }
-
-      .section-title::after {
-        content: '';
-        width: 54px;
-        height: 2px;
-        background: linear-gradient(90deg, var(--red), transparent);
-        border-radius: 999px;
-        transform: translateY(1px);
-      }
-
-      .intro {
-        color: var(--muted);
-        max-width: 70ch;
-        line-height: 1.55;
-      }
-
-      .card-grid {
-        margin-top: 0.75rem;
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.9rem;
-      }
-
-      .offer-mini-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.9rem;
-        margin-top: 1rem;
-      }
-
-      .offer-mini {
-        position: relative;
-        overflow: hidden;
-        border-radius: 20px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        background:
-          radial-gradient(circle at top left, rgba(255, 255, 255, 0.14), transparent 32%),
-          linear-gradient(180deg, #ff272d 0%, #d3171c 100%);
-        padding: 0.95rem;
-        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
-      }
-
-      .offer-mini::before {
-        content: '';
-        position: absolute;
-        inset: 10px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        border-radius: 14px;
-        pointer-events: none;
-      }
-
-      .offer-mini-kicker {
-        margin: 0;
-        color: rgba(255, 255, 255, 0.84);
-        font-size: 0.64rem;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-
-      .offer-mini h3 {
-        margin: 0.38rem 0 0;
-        font-size: 1.2rem;
+        color: inherit;
+        font-family: var(--font-display);
+        font-weight: 900;
         line-height: 1.02;
         text-transform: uppercase;
+        text-wrap: balance;
+        overflow-wrap: break-word;
+        min-width: 0;
+      }
+      p { text-wrap: pretty; }
+      .container { width: min(100% - 2rem, var(--container)); margin-inline: auto; }
+      .skip-link {
+        position: fixed;
+        z-index: 2000;
+        inset: 0 auto auto 0;
+        padding: var(--space-3) var(--space-4);
+        background: var(--color-brand);
+        color: var(--color-brand-ink);
+        transform: translateY(-120%);
+      }
+      .skip-link:focus { transform: translateY(0); }
+
+      :where(a, button, input, select):focus-visible {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 3px;
+      }
+      :where(button, .button):active { transform: translateY(1px); }
+      :where(button, input, select):disabled {
+        cursor: not-allowed;
+        opacity: 0.55;
+        filter: grayscale(1);
       }
 
-      .offer-mini-copy {
-        margin: 0.26rem 0 0;
-        color: rgba(255, 255, 255, 0.9);
-        font-size: 0.78rem;
+      .site-header {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 100;
+        background: var(--color-paper);
+        border-bottom: var(--rule-strong) solid var(--color-ink);
       }
-
-      .offer-mini-list {
-        list-style: none;
-        padding: 0;
-        margin: 0.65rem 0 0;
-        display: grid;
-        gap: 0.25rem;
-      }
-
-      .offer-mini-list li {
-        position: relative;
-        padding-left: 0.75rem;
-        font-size: 0.76rem;
-        line-height: 1.25;
-        color: rgba(255, 255, 255, 0.92);
-      }
-
-      .offer-mini-list li::before {
-        content: '•';
-        position: absolute;
-        left: 0;
-      }
-
-      .offer-mini-footer {
+      .header-inner {
+        min-height: 72px;
         display: flex;
-        align-items: end;
+        align-items: center;
         justify-content: space-between;
-        gap: 0.8rem;
-        margin-top: 0.7rem;
+        gap: var(--space-4);
       }
-
-      .offer-mini-price {
-        margin: 0;
-        font-size: 2rem;
-        line-height: 0.9;
-        font-weight: 900;
-        letter-spacing: -0.06em;
+      .brand { display: inline-flex; align-items: center; text-decoration: none; }
+      .brand img { width: 126px; height: 58px; object-fit: contain; }
+      .site-nav { display: flex; align-items: center; gap: var(--space-5); }
+      .site-nav a {
+        font-size: 0.92rem;
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-color: transparent;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.3em;
       }
+      .site-nav a:hover { text-decoration-color: var(--color-brand); }
+      .header-call { white-space: nowrap; }
 
-      .offer-mini-tag {
+      .button {
+        min-height: 48px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        padding: 0.34rem 0.62rem;
-        border-radius: 999px;
-        background: rgba(255, 255, 255, 0.96);
-        color: #b30d12;
-        font-size: 0.58rem;
-        font-weight: 800;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .offers {
-        margin-top: 0.8rem;
-      }
-
-      .offers-head {
-        display: flex;
-        justify-content: space-between;
-        align-items: end;
-        gap: 1rem;
-        margin-bottom: 1rem;
-      }
-
-      .offers-head p {
-        margin: 0.45rem 0 0;
-        max-width: 66ch;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .steps {
-        margin-top: 1.1rem;
-        position: relative;
-      }
-
-      .steps-head {
-        text-align: center;
-        margin-bottom: 0.8rem;
-      }
-
-      .steps-head h3 {
-        margin: 0;
-        color: var(--red);
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        font-size: clamp(1.15rem, 2vw, 1.75rem);
-      }
-
-      .steps-head p {
-        margin: 0.55rem auto 0;
-        max-width: 60ch;
-        color: var(--muted);
-        line-height: 1.75;
-      }
-
-      .steps-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1rem;
-        position: relative;
-      }
-
-      .steps-grid::before {
-        content: '';
-        position: absolute;
-        top: 72px;
-        left: 12%;
-        right: 12%;
-        height: 2px;
-        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
-      }
-
-      .step-card {
-        position: relative;
-        text-align: center;
-        padding: 1.2rem 1rem 1.4rem;
-        border-radius: 18px;
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
-        backdrop-filter: blur(10px);
-        overflow: hidden;
-        transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-      }
-
-      .step-card:hover {
-        transform: translateY(-6px);
-        border-color: rgba(226, 33, 33, 0.6);
-        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
-      }
-
-      .step-icon {
-        width: 92px;
-        height: 92px;
-        margin: 0 auto 1rem;
-        border-radius: 50%;
-        display: grid;
-        place-items: center;
-        background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.16), transparent 40%),
-          linear-gradient(180deg, #f11b1b, #b40f0f);
-        box-shadow: 0 14px 30px rgba(226, 33, 33, 0.35);
-        position: relative;
-        animation: iconFloat 8s ease-in-out infinite;
-      }
-
-      .step-icon::after {
-        position: relative;
-        z-index: 1;
-        font-size: 2.3rem;
+        border: var(--rule-strong) solid var(--color-ink);
+        border-radius: var(--radius);
+        padding: 0.7rem 1.15rem;
+        font-family: var(--font-display);
+        font-size: 1.05rem;
+        font-weight: 900;
         line-height: 1;
-        filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.25));
-        animation: iconSpin 12s linear infinite;
-      }
-
-      .step-card:nth-child(1) .step-icon::after {
-        content: '🎟️';
-      }
-
-      .step-card:nth-child(2) .step-icon::after {
-        content: '📅';
-      }
-
-      .step-card:nth-child(3) .step-icon::after {
-        content: '🥋';
-      }
-
-      .step-card:nth-child(2) .step-icon {
-        animation-delay: -2s;
-      }
-
-      .step-card:nth-child(3) .step-icon {
-        animation-delay: -4s;
-      }
-
-      .step-card:nth-child(2) .step-icon::after {
-        animation-delay: -2s;
-      }
-
-      .step-card:nth-child(3) .step-icon::after {
-        animation-delay: -4s;
-      }
-
-      .step-num {
-        position: absolute;
-        top: 12px;
-        right: 12px;
-        font-size: 0.72rem;
-        letter-spacing: 0.18em;
-        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
         text-transform: uppercase;
-      }
-
-      .step-card h4 {
-        margin: 0;
-        color: var(--red);
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        font-size: 1.18rem;
-      }
-
-      .step-card p {
-        margin: 0.7rem auto 0;
-        max-width: 22ch;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .card {
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 18px;
-        background:
-          radial-gradient(circle at top left, rgba(226, 33, 33, 0.08), transparent 30%),
-          linear-gradient(180deg, rgba(18, 18, 18, 0.92), rgba(10, 10, 10, 0.9));
-        padding: 1.05rem;
-        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
-        transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-      }
-
-      .card:hover {
-        transform: translateY(-6px);
-        border-color: rgba(226, 33, 33, 0.42);
-        box-shadow: 0 24px 62px rgba(0, 0, 0, 0.34);
-      }
-
-      .card h4 {
-        margin: 0;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        font-size: 0.95rem;
-      }
-
-      .card h4 .accent {
-        color: var(--red);
-      }
-
-      .card p {
-        margin: 0.6rem 0 0;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .card-media {
-        position: relative;
-        overflow: hidden;
-        border-radius: 10px;
-        aspect-ratio: 4 / 3;
-        margin-bottom: 0.9rem;
-        border: 1px solid var(--line);
-      }
-
-      .card-media img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .story {
-        display: grid;
-        grid-template-columns: 0.95fr 1.05fr;
-        gap: 1rem;
-        align-items: stretch;
-        background:
-          radial-gradient(circle at top left, rgba(226, 33, 33, 0.08), transparent 34%),
-          rgba(9, 9, 9, 0.88);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 20px;
-        padding: 1.1rem;
-        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.26);
-      }
-
-      .story-media {
-        border-radius: 12px;
-        overflow: hidden;
-        min-height: 320px;
-        border: 1px solid var(--line);
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
-        display: grid;
-        place-items: center;
-        position: relative;
-      }
-
-      .story-media img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        position: relative;
-        z-index: 1;
-      }
-
-      .story-media::before {
-        content: '';
-        position: absolute;
-        inset: 0;
-        z-index: 0;
-        background:
-          radial-gradient(circle at 20% 20%, rgba(226, 33, 33, 0.12), transparent 28%),
-          linear-gradient(135deg, transparent 0 42%, rgba(255, 255, 255, 0.04) 42% 58%, transparent 58% 100%);
-      }
-
-      .story-media::after {
-        content: '';
-        position: relative;
-        z-index: 2;
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(180deg, transparent 0 65%, rgba(0, 0, 0, 0.2) 100%);
-      }
-
-      .story p {
-        margin: 0;
-        line-height: 1.9;
-        color: var(--muted);
-      }
-
-      .story .owner {
-        margin-top: 0.8rem;
-        color: var(--white);
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 0.14em;
-      }
-
-      .story .owner .accent {
-        color: var(--red);
-      }
-
-      .gallery {
-        margin-top: 0.9rem;
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.9rem;
-      }
-
-      .gallery-item {
-        border-radius: 12px;
-        overflow: hidden;
-        border: 1px solid var(--line);
-        aspect-ratio: 16 / 10;
-      }
-
-      .gallery-item img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .reels {
-        padding-top: 1rem;
-      }
-
-      .reels-head {
-        display: flex;
-        justify-content: space-between;
-        align-items: end;
-        gap: 1rem;
-        margin-bottom: 1rem;
-      }
-
-      .reels-head p {
-        margin: 0.5rem 0 0;
-        max-width: 56ch;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .reels-nav {
-        display: flex;
-        gap: 0.5rem;
-        justify-content: flex-end;
-        margin-bottom: 0.75rem;
-      }
-
-      .reels-nav button {
-        border: 1px solid var(--line);
-        background: rgba(0, 0, 0, 0.35);
-        color: var(--text);
-        border-radius: 999px;
-        padding: 0.55rem 0.8rem;
-        font-size: 0.72rem;
-        font-weight: 800;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
+        white-space: nowrap;
         cursor: pointer;
+        transition: background-color 150ms ease, color 150ms ease, transform 100ms ease;
       }
+      .button-primary { background: var(--color-brand); border-color: var(--color-brand); color: var(--color-brand-ink); }
+      .button-primary:hover { background: var(--color-brand-dark); border-color: var(--color-brand-dark); }
+      .button-secondary { background: transparent; color: var(--color-ink); }
+      .button-secondary:hover { background: var(--color-ink); color: var(--color-paper); }
 
+      .hero {
+        width: min(100% - 2rem, 1520px);
+        height: calc(100svh - 72px);
+        min-height: 680px;
+        max-height: 900px;
+        margin-inline: auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1.18fr) minmax(360px, 0.82fr);
+        border-bottom: var(--rule-strong) solid var(--color-ink);
+      }
+      .hero-media { position: relative; min-height: 0; overflow: clip; background: var(--color-ink); color: var(--color-paper); }
+      .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
+      .hero-media::after { content: ""; position: absolute; inset: 0; background: var(--color-overlay); }
+      .hero-copy {
+        position: absolute;
+        z-index: 1;
+        inset: auto var(--space-6) var(--space-6);
+        max-width: 760px;
+        color: var(--color-white);
+      }
+      .hero-copy h1 { max-width: 10ch; font-size: clamp(3.7rem, 8vw, 7.5rem); overflow-wrap: break-word; word-break: normal; hyphens: none; }
+      .hero-copy h1 span { display: block; white-space: nowrap; }
+      .hero-copy p { max-width: 42ch; margin: var(--space-3) 0 0; font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
+      .hero-form-wrap {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: var(--space-6);
+        background: var(--color-paper-2);
+      }
+      .hero-form-wrap h2 { font-size: clamp(2.5rem, 4.2vw, 4.25rem); }
+      .hero-form-wrap > p { margin: var(--space-2) 0 var(--space-5); max-width: 38ch; color: var(--color-muted); }
+      .trial-form { display: grid; gap: var(--space-2); }
+      .field { display: grid; gap: var(--space-1); }
+      .field label { font-size: 0.9rem; font-weight: 700; }
+      .field input, .field select {
+        width: 100%;
+        min-height: 50px;
+        border: var(--rule) solid var(--color-muted);
+        border-radius: var(--radius);
+        background: var(--color-white);
+        color: var(--color-ink);
+        padding: 0.75rem 0.85rem;
+        caret-color: var(--color-brand);
+      }
+      .trial-note { margin: var(--space-3) 0 0; color: var(--color-muted); font-size: 0.88rem; }
+
+      .section { padding-block: var(--space-8); border-bottom: var(--rule) solid var(--color-rule); }
+      .section-head {
+        display: grid;
+        grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+        gap: var(--space-6);
+        align-items: end;
+        margin-bottom: var(--space-6);
+        border-top: var(--rule-strong) solid var(--color-rule-strong);
+        padding-top: var(--space-3);
+      }
+      .section-head h2 { font-size: clamp(2.8rem, 6vw, 5.8rem); }
+      .section-head p { max-width: 52ch; margin: 0; justify-self: end; color: var(--color-muted); }
+
+      .program-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: var(--rule-strong) solid var(--color-ink); }
+      .program { min-width: 0; padding: var(--space-5); border-inline-end: var(--rule) solid var(--color-rule); }
+      .program:last-child { border-inline-end: 0; }
+      .program h3 { font-size: clamp(2rem, 3.5vw, 3.2rem); }
+      .program p { margin: var(--space-2) 0 0; color: var(--color-muted); }
+
+      .offer-band { background: var(--color-ink); color: var(--color-paper); }
+      .offer-grid { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: var(--space-7); align-items: center; }
+      .offer-price { font-family: var(--font-display); font-size: clamp(5rem, 12vw, 10rem); line-height: 0.8; font-variant-numeric: tabular-nums; }
+      .offer-copy h2 { font-size: clamp(3rem, 6vw, 5.5rem); }
+      .offer-copy p { max-width: 48ch; margin: var(--space-3) 0 var(--space-5); color: var(--color-paper-3); }
+      .offer-copy .button-secondary { border-color: var(--color-paper); color: var(--color-paper); }
+      .offer-copy .button-secondary:hover { background: var(--color-paper); color: var(--color-ink); }
+
+      .schedule-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr); gap: var(--space-7); }
+      .schedule-table { width: 100%; border-collapse: collapse; border-block: var(--rule-strong) solid var(--color-ink); }
+      .schedule-table th, .schedule-table td { padding: 1rem 0.4rem; border-top: var(--rule) solid var(--color-rule); text-align: left; vertical-align: top; }
+      .schedule-table th { width: 76%; font-weight: 700; }
+      .schedule-table td { font-family: var(--font-mono); font-weight: 700; text-align: right; white-space: nowrap; }
+      .location-card { border-top: var(--rule-strong) solid var(--color-ink); padding-top: var(--space-4); }
+      .location-card h3 { font-size: clamp(2.2rem, 4vw, 3.6rem); }
+      .location-card address { margin: var(--space-3) 0; font-style: normal; }
+      .location-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
+      .map-frame { margin-top: var(--space-6); min-height: 340px; border: var(--rule) solid var(--color-rule); border-radius: var(--radius); overflow: clip; }
+      .map-frame iframe { width: 100%; min-height: 340px; border: 0; }
+
+      .about-layout { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--space-7); align-items: start; }
+      .about-layout img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: var(--radius); }
+      .about-copy h2 { font-size: clamp(3.2rem, 7vw, 6.5rem); }
+      .about-copy p { max-width: 60ch; color: var(--color-muted); }
+      .about-facts { margin: var(--space-5) 0 0; padding: 0; list-style: none; border-block: var(--rule-strong) solid var(--color-ink); }
+      .about-facts li { display: flex; justify-content: space-between; gap: var(--space-4); padding: 0.85rem 0; border-top: var(--rule) solid var(--color-rule); }
+      .about-facts strong { font-family: var(--font-display); font-size: 1.35rem; text-transform: uppercase; }
+
+      .reels { background: var(--color-paper-2); }
+      .reels-controls { display: flex; gap: var(--space-2); justify-content: flex-end; margin-bottom: var(--space-3); }
       .reels-track {
         display: grid;
         grid-auto-flow: column;
-        grid-auto-columns: minmax(78vw, 980px);
-        gap: 1rem;
+        grid-auto-columns: minmax(320px, 42%);
+        gap: var(--space-3);
         overflow-x: auto;
-        padding: 0.5rem 0 0.25rem;
-        scroll-snap-type: x mandatory;
-        scroll-behavior: smooth;
-        overscroll-behavior-x: contain;
-        -webkit-overflow-scrolling: touch;
-      }
-
-      .reels-track::-webkit-scrollbar {
-        height: 10px;
-      }
-
-      .reels-track::-webkit-scrollbar-thumb {
-        background: rgba(255, 255, 255, 0.18);
-        border-radius: 999px;
-      }
-
-      .reels-track::-webkit-scrollbar-track {
-        background: rgba(255, 255, 255, 0.04);
-      }
-
-      .reel-panel {
-        position: relative;
-        min-height: min(78vh, 760px);
-        overflow: hidden;
-        border-radius: 24px;
-        border: 1px solid var(--line);
-        background: #050505;
-        scroll-snap-align: start;
-      }
-
-      .reel-panel video {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        filter: contrast(1.08) saturate(0.95) brightness(0.84);
-      }
-
-      .reel-panel::before {
-        content: '';
-        position: absolute;
-        inset: 0;
-        background:
-          radial-gradient(circle at 20% 20%, rgba(226, 33, 33, 0.24), transparent 26%),
-          linear-gradient(180deg, rgba(7, 7, 7, 0.08), rgba(7, 7, 7, 0.72));
-        z-index: 1;
-      }
-
-      .reel-panel::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        background-image: linear-gradient(transparent 0 97%, rgba(255, 255, 255, 0.05) 97% 100%);
-        background-size: 100% 8px;
-        opacity: 0.14;
-        z-index: 1;
-        pointer-events: none;
-      }
-
-      .reel-copy {
-        position: relative;
-        z-index: 2;
-        min-height: inherit;
-        display: flex;
-        flex-direction: column;
-        justify-content: end;
-        padding: clamp(1.2rem, 3vw, 2rem);
-      }
-
-      .reel-tag {
-        display: inline-flex;
-        width: fit-content;
-        padding: 0.45rem 0.75rem;
-        border-radius: 999px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: rgba(0, 0, 0, 0.56);
-        font-size: 0.72rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .reel-copy h3 {
-        margin: 0.8rem 0 0.35rem;
-        font-size: clamp(1.8rem, 4vw, 3.2rem);
-        text-transform: uppercase;
-        letter-spacing: -0.04em;
-      }
-
-      .reel-copy p {
-        margin: 0;
-        color: rgba(255, 255, 255, 0.82);
-        max-width: 52ch;
-        line-height: 1.8;
-      }
-
-      .location-wrap {
-        margin-top: 1rem;
-        display: grid;
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-        gap: 1rem;
-      }
-
-      .location-copy {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        padding: 1.2rem;
-        background: rgba(9, 9, 9, 0.82);
-      }
-
-      .location-copy p {
-        margin: 0.6rem 0;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .location-copy p:first-child {
-        margin-top: 0;
-      }
-
-      .location-copy strong {
-        color: var(--text);
-      }
-
-      .map-frame {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        overflow: hidden;
-        min-height: 320px;
-      }
-
-      .map-frame iframe {
-        border: 0;
-        width: 100%;
-        height: 100%;
-        min-height: 320px;
-        display: block;
-      }
-
-      .copy-address {
-        margin-top: 0.8rem;
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        background: transparent;
-        color: var(--text);
-        text-transform: uppercase;
-        letter-spacing: 0.09em;
-        font-weight: 700;
-        padding: 0.6rem 0.9rem;
-        font-size: 0.72rem;
-        cursor: pointer;
-      }
-
-      .copy-address:hover {
-        border-color: var(--red);
-        color: var(--red);
-      }
-
-      .social-links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.6rem;
-        margin-top: 0.8rem;
-      }
-
-      .social-links a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 0.6rem 0.85rem;
-        border-radius: 999px;
-        border: 1px solid var(--line);
-        color: var(--text);
-        text-decoration: none;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        font-size: 0.72rem;
-        font-weight: 700;
-      }
-
-      .social-links a .fb-icon {
-        width: 0.9rem;
-        height: 0.9rem;
-        margin-right: 0.45rem;
-        color: currentColor;
-        flex: 0 0 auto;
-      }
-
-      .social-links a:hover {
-        border-color: var(--red);
-        color: var(--red);
-      }
-
-      .trust {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 0.8rem;
-      }
-
-      .reviews {
-        margin-top: 1rem;
-      }
-
-      .reviews-head {
-        display: flex;
-        justify-content: space-between;
-        align-items: end;
-        gap: 1rem;
-        margin-bottom: 1rem;
-      }
-
-      .reviews-head p {
-        margin: 0.45rem 0 0;
-        max-width: 64ch;
-        color: var(--muted);
-        line-height: 1.7;
-      }
-
-      .review-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.9rem;
-      }
-
-      .review-card {
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 18px;
-        background:
-          radial-gradient(circle at top left, rgba(226, 33, 33, 0.06), transparent 28%),
-          rgba(9, 9, 9, 0.88);
-        padding: 1rem 1rem 1.1rem;
-        box-shadow: 0 16px 42px rgba(0, 0, 0, 0.24);
-      }
-
-      .review-stars {
-        color: var(--red);
-        letter-spacing: 0.12em;
-        font-size: 0.82rem;
-        margin-bottom: 0.7rem;
-      }
-
-      .review-card p {
-        margin: 0;
-        color: var(--text);
-        line-height: 1.7;
-      }
-
-      .review-meta {
-        margin-top: 0.8rem;
-        color: var(--muted);
-        font-size: 0.72rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .schedule {
-        margin-top: 1rem;
-      }
-
-      .schedule-wrap {
-        display: grid;
-        grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.1fr);
-        gap: 1rem;
-      }
-
-      .hours-card {
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        background: rgba(12, 12, 12, 0.88);
-        overflow: hidden;
-        border-radius: 18px;
-        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
-      }
-
-      .hours-head {
-        padding: 1rem 1.15rem 0.85rem;
-        background: #f2f2f2;
-        color: #0a0a0a;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        font-size: 0.78rem;
-        font-weight: 900;
-      }
-
-      .hours-list {
-        padding: 1rem 1.15rem 1.1rem;
-        margin-left: 1.05rem;
-        border-left: 1px solid rgba(255, 255, 255, 0.12);
-        display: grid;
-        gap: 0.65rem;
-      }
-
-      .hours-row {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 0.9rem;
-        font-size: 0.95rem;
-        line-height: 1.25;
-      }
-
-      .hours-row strong {
-        font-weight: 700;
-      }
-
-      .hours-row span {
-        color: rgba(255, 255, 255, 0.88);
-      }
-
-      .hours-row.today strong,
-      .hours-row.today span {
-        color: var(--red);
-      }
-
-      .hours-note {
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        background:
-          radial-gradient(circle at top left, rgba(226, 33, 33, 0.08), transparent 30%),
-          rgba(9, 9, 9, 0.88);
-        padding: 1.15rem;
-        border-radius: 18px;
-        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
-      }
-
-      .hours-note h3 {
-        margin: 0 0 0.5rem;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        font-size: 1rem;
-      }
-
-      .hours-note p {
-        margin: 0;
-        color: var(--muted);
-        line-height: 1.8;
-      }
-
-      .stat {
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 16px;
-        padding: 1rem 1rem 0.9rem;
-        background: rgba(8, 8, 8, 0.85);
-      }
-
-      .stat h3 {
-        margin: 0;
-        font-size: 1.8rem;
-      }
-
-      .stat h3 .accent {
-        color: var(--red);
-      }
-
-      .stat p {
-        margin: 0.3rem 0 0;
-        color: var(--muted);
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-      }
-
-      footer {
-        border-top: 1px solid var(--line);
-        padding: 1.8rem 0 3rem;
-        color: var(--muted);
-        position: relative;
-        z-index: 2;
-      }
-
-      .footer-row {
-        display: flex;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        gap: 1rem;
-      }
-
-      .a11y-fab {
-        position: fixed;
-        right: 18px;
-        bottom: 18px;
-        z-index: 60;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: rgba(10, 10, 10, 0.92);
-        color: var(--white);
-        border-radius: 999px;
-        padding: 0.72rem 0.95rem;
-        font-size: 0.72rem;
-        font-weight: 800;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        cursor: pointer;
-      }
-
-      .a11y-panel {
-        position: fixed;
-        right: 18px;
-        bottom: 68px;
-        width: min(280px, calc(100vw - 36px));
-        z-index: 60;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        background: rgba(8, 8, 8, 0.96);
-        backdrop-filter: blur(12px);
-        border-radius: 18px;
-        padding: 0.9rem;
-        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.38);
-        display: none;
-      }
-
-      .a11y-panel.open {
-        display: grid;
-        gap: 0.6rem;
-      }
-
-      .a11y-panel h3 {
-        margin: 0 0 0.2rem;
-        font-size: 0.82rem;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-
-      .a11y-actions {
-        display: grid;
-        gap: 0.5rem;
-      }
-
-      .a11y-actions button {
-        width: 100%;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        background: rgba(255, 255, 255, 0.04);
-        color: var(--text);
-        padding: 0.72rem 0.8rem;
-        border-radius: 12px;
-        text-align: left;
-        font-weight: 700;
-        cursor: pointer;
-      }
-
-      .a11y-actions button.active {
-        border-color: var(--red);
-        color: var(--red);
-      }
-
-      html.modal-open,
-      body.modal-open {
-        overflow: hidden;
-        perspective: none;
-      }
-
-      .special-offer-modal {
-        position: fixed;
-        inset: 0;
-        z-index: 1000;
-        display: grid;
-        place-items: center;
-        padding: 1.25rem;
-        background: rgba(0, 0, 0, 0.82);
-        opacity: 0;
-        visibility: hidden;
-        transition: opacity 180ms ease, visibility 180ms ease;
-      }
-
-      .special-offer-modal.open {
-        opacity: 1;
-        visibility: visible;
-      }
-
-      .special-offer-dialog {
-        position: relative;
-        z-index: 1;
-        width: min(92vw, 70.4vh, 620px);
-        aspect-ratio: 1122 / 1402;
-      }
-
-      .special-offer-dialog img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        border-radius: 18px;
-        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
-      }
-
-      .special-offer-close {
-        position: absolute;
-        z-index: 2;
-        top: -14px;
-        right: -14px;
-        width: 44px;
-        height: 44px;
-        border: 2px solid var(--white);
-        border-radius: 50%;
-        background: var(--red);
-        color: var(--white);
-        font: 900 1.5rem/1 sans-serif;
-        cursor: pointer;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      }
-
-      .special-offer-close:focus-visible {
-        outline: 3px solid var(--white);
-        outline-offset: 3px;
-      }
-
-      a:focus-visible,
-      button:focus-visible,
-      input:focus-visible,
-      select:focus-visible {
-        outline: 2px solid var(--red);
-        outline-offset: 3px;
-      }
-
-      .highlight {
-        color: var(--red);
-      }
-
-      .reveal {
-        opacity: 0;
-        transform: translateY(14px);
-        transition: opacity 0.6s ease, transform 0.6s ease;
-      }
-
-      .reveal.show {
-        opacity: 1;
-        transform: translateY(0);
-      }
+        overscroll-behavior-inline: contain;
+        scroll-snap-type: inline mandatory;
+        scrollbar-width: thin;
+        padding-bottom: var(--space-3);
+      }
+      .reel-panel { position: relative; min-height: 600px; overflow: clip; scroll-snap-align: start; background: var(--color-ink); color: var(--color-paper); border-radius: var(--radius); }
+      .reel-video { width: 100%; height: 100%; min-height: 600px; object-fit: cover; }
+      .reel-copy { position: absolute; inset: auto 0 0; padding: var(--space-5); background: var(--color-overlay-strong); }
+      .reel-copy h3 { font-size: clamp(2rem, 4vw, 3.6rem); }
+      .reel-copy p { margin: var(--space-2) 0 0; color: var(--color-paper-3); }
+      .reel-tag { display: block; margin-bottom: var(--space-2); font-size: 0.85rem; }
+
+      .site-footer { padding-block: var(--space-7); background: var(--color-ink); color: var(--color-paper); }
+      .footer-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-6); align-items: end; }
+      .footer-mark { font-family: var(--font-display); font-size: clamp(3.2rem, 8vw, 7rem); line-height: 0.85; text-transform: uppercase; }
+      .footer-contact { text-align: right; }
+      .footer-contact a { text-decoration-color: var(--color-brand); text-underline-offset: 0.25em; }
+
+      .special-offer-modal { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: var(--space-3); background: var(--color-modal); opacity: 0; visibility: hidden; transition: opacity 160ms ease, visibility 160ms ease; }
+      .special-offer-modal.open { opacity: 1; visibility: visible; }
+      .special-offer-dialog { position: relative; width: min(92%, 620px); max-height: calc(100dvh - 1.5rem); aspect-ratio: 1122 / 1402; }
+      .special-offer-dialog img { width: 100%; height: 100%; object-fit: contain; border-radius: var(--radius); }
+      .special-offer-close { position: absolute; z-index: 1; inset: var(--space-2) var(--space-2) auto auto; width: 48px; height: 48px; border: var(--rule-strong) solid var(--color-white); border-radius: 50%; background: var(--color-brand); color: var(--color-brand-ink); font-size: 1.6rem; font-weight: 900; cursor: pointer; }
+
+      .a11y-fab { position: fixed; z-index: 120; inset: auto max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto; width: 48px; height: 48px; display: grid; place-items: center; border: var(--rule-strong) solid var(--color-paper); border-radius: 50%; background: var(--color-ink); color: var(--color-paper); cursor: pointer; }
+      .a11y-fab svg { width: 24px; height: 24px; fill: currentColor; }
+      .a11y-panel { position: fixed; z-index: 119; inset: auto 12px 72px auto; width: min(280px, calc(100% - 24px)); display: none; gap: var(--space-2); padding: var(--space-3); background: var(--color-paper); color: var(--color-ink); border: var(--rule-strong) solid var(--color-ink); border-radius: var(--radius); }
+      .a11y-panel.open { display: grid; }
+      .a11y-panel h2 { font-size: 1.7rem; }
+      .a11y-actions { display: grid; gap: var(--space-2); }
+      .a11y-actions button { min-height: 44px; border: var(--rule) solid var(--color-muted); border-radius: var(--radius); background: transparent; color: var(--color-ink); text-align: left; cursor: pointer; }
+      .a11y-actions button.active { border-color: var(--color-brand); background: var(--color-paper-2); }
+      html.a11y-large { font-size: 118%; }
+      html.a11y-high-contrast { --color-paper: var(--color-hc-paper); --color-paper-2: var(--color-hc-paper); --color-ink: var(--color-hc-ink); --color-muted: var(--color-hc-muted); --color-rule: var(--color-hc-rule); }
 
       @media (max-width: 920px) {
-        .special-offer-modal {
-          padding: 0.75rem;
-        }
-
-        .special-offer-close {
-          top: 8px;
-          right: 8px;
-        }
-
-        html,
-        body {
-          background:
-            linear-gradient(180deg, rgba(5, 5, 5, 0.9), rgba(5, 5, 5, 0.9)),
-            url('assets/backgrounds/dojo-bg.png') center center / cover no-repeat fixed;
-        }
-
-        .dojo-bg {
-          opacity: 0.18;
-          filter: grayscale(1) contrast(1) brightness(1.03);
-          animation-duration: 40s;
-        }
-
-        .cursor-glow {
-          opacity: 0.45;
-        }
-
-        .topbar {
-          backdrop-filter: blur(12px);
-        }
-
-        .hero-content,
-        .card-grid,
-        .offer-mini-grid,
-        .offers-grid,
-        .trust,
-        .review-grid,
-        .schedule-wrap,
-        .story,
-        .gallery,
-        .reels-head {
-          grid-template-columns: 1fr;
-        }
-
-        .wrap {
-          padding: 0 1rem;
-        }
-
-        .topbar-inner {
-          min-height: 64px;
-        }
-
-        .hero-stage {
-          min-height: auto;
-          border-radius: 18px;
-        }
-
-        .hero-content {
-          gap: 0.9rem;
-          padding: 0.95rem;
-          padding-bottom: 1rem;
-        }
-
-        .bg-video {
-          display: none;
-        }
-
-        html,
-        body {
-          perspective: none;
-        }
-
-        section.is-3d {
-          transition: none;
-        }
-
-        .hero-copy {
-          order: 0;
-        }
-
-        .hero-video-card {
-          min-height: 220px;
-          order: -1;
-        }
-
-        .hero-panel {
-          width: 100%;
-          justify-self: stretch;
-          order: 2;
-        }
-
-        .hero h1 {
-          font-size: clamp(2rem, 12vw, 3.4rem);
-          max-width: 10ch;
-        }
-
-        .hero p,
-        .intro,
-        .reels-head p,
-        .reel-copy p,
-        .story p,
-        .location-copy p,
-        .card p,
-        .step-card p {
-          font-size: 0.98rem;
-          line-height: 1.7;
-        }
-
-        .btn {
-          width: 100%;
-          text-align: center;
-          margin-left: 0;
-          margin-bottom: 0.55rem;
-        }
-
-        .btn.secondary {
-          margin-left: 0;
-        }
-
-        .card,
-        .step-card,
-        .story,
-        .location-copy,
-        .hero-panel {
-          border-radius: 16px;
-        }
-
-        .card-grid,
-        .offer-mini-grid,
-        .steps-grid {
-          gap: 0.85rem;
-        }
-
-        .steps-grid::before {
-          display: none;
-        }
-
-        .step-card {
-          padding: 1rem;
-        }
-
-        .step-icon {
-          width: 76px;
-          height: 76px;
-          margin-bottom: 0.8rem;
-        }
-
-        .step-icon::after {
-          font-size: 1.9rem;
-        }
-
-        .map-frame,
-        .map-frame iframe {
-          min-height: 240px;
-        }
-
-        .reel-panel {
-          min-height: 72vh;
-        }
-
-        .reels-track {
-          grid-auto-columns: minmax(86vw, 86vw);
-          gap: 0.8rem;
-        }
-
-        .reels-nav {
-          justify-content: space-between;
-        }
-
-        .reviews-head {
-          align-items: flex-start;
-          flex-direction: column;
-        }
-
-        .top-nav {
-          display: none;
-        }
-
-        .mobile-call {
-          display: inline-flex;
-          min-height: 44px;
-          align-items: center;
-          justify-content: center;
-          padding: 0.65rem 0.9rem;
-          border-radius: 999px;
-          background: var(--red);
-          color: var(--white);
-          text-decoration: none;
-          font-size: 0.76rem;
-          font-weight: 900;
-          letter-spacing: 0.08em;
-          text-transform: uppercase;
-        }
-
-        .brand {
-          padding: 0.15rem 0.25rem;
-        }
-
-        .brand-logo {
-          width: 108px;
-          height: 42px;
-        }
+        .site-nav { display: none; }
+        .hero { width: 100%; height: auto; min-height: auto; max-height: none; grid-template-columns: minmax(0, 1fr); }
+        .hero-media { min-height: 68svh; }
+        .hero-copy { inset: auto var(--space-4) var(--space-5); }
+        .hero-copy h1 { font-size: clamp(3.25rem, 14vw, 5.5rem); }
+        .hero-form-wrap { padding: var(--space-6) var(--space-4); }
+        .section { padding-block: var(--space-7); }
+        .section-head, .offer-grid, .schedule-layout, .about-layout { grid-template-columns: minmax(0, 1fr); }
+        .section-head p { justify-self: start; }
+        .program-grid { grid-template-columns: minmax(0, 1fr); }
+        .program { border-inline-end: 0; border-bottom: var(--rule) solid var(--color-rule); }
+        .program:last-child { border-bottom: 0; }
+        .offer-grid { gap: var(--space-4); }
+        .offer-price { font-size: clamp(6rem, 30vw, 10rem); }
+        .about-layout img { aspect-ratio: 16 / 10; }
+        .reels-track { grid-auto-columns: minmax(290px, 82%); }
+        .footer-grid { grid-template-columns: minmax(0, 1fr); }
+        .footer-contact { text-align: left; }
       }
 
-      @media (max-width: 520px) {
-        .wrap { padding-inline: 0.75rem; }
-
-        .topbar-inner {
-          min-height: 60px;
-          padding-top: env(safe-area-inset-top);
-        }
-
-        .brand-logo {
-          width: 96px;
-          height: 38px;
-        }
-
-        .mobile-call {
-          min-height: 46px;
-          padding-inline: 0.85rem;
-        }
-
-        .hero { padding-top: 0.7rem; }
-        .hero-content { padding: 0.75rem; }
-
-        .hero-copy,
-        .hero-panel { transform: none; }
-
-        .hero h1 {
-          max-width: none;
-          font-size: clamp(2.25rem, 13vw, 3.15rem);
-          line-height: 0.98;
-        }
-
-        .hero-actions {
-          display: grid;
-          grid-template-columns: 1fr;
-          gap: 0.6rem;
-        }
-
-        .btn {
-          display: inline-flex;
-          min-height: 48px;
-          align-items: center;
-          justify-content: center;
-          margin: 0;
-        }
-
-        .hero-trust span {
-          font-size: 0.7rem;
-          line-height: 1.35;
-        }
-
-        .hero-panel,
-        .lead-form,
-        .card,
-        .step-card,
-        .story,
-        .location-copy,
-        .hours-note { padding: 0.9rem; }
-
-        .lead-form input,
-        .lead-form select,
-        .lead-form button {
-          min-height: 48px;
-          font-size: 1rem;
-        }
-
-        .hours-list {
-          margin-left: 0.75rem;
-          padding: 0.9rem 0.85rem 1rem;
-        }
-
-        .hours-row {
-          grid-template-columns: minmax(0, 1fr) auto;
-          gap: 0.55rem;
-          font-size: 0.9rem;
-          line-height: 1.4;
-        }
-
-        .hours-row span { white-space: nowrap; }
-
-        .copy-address,
-        .social-links a { min-height: 44px; }
-
-        .reels-track { grid-auto-columns: calc(100vw - 2rem); }
-
-        .reel-panel {
-          min-height: 68vh;
-          min-height: 68svh;
-        }
-
-        .reel-copy { padding: 1.1rem; }
-
-        .special-offer-modal {
-          padding:
-            max(0.5rem, env(safe-area-inset-top))
-            max(0.5rem, env(safe-area-inset-right))
-            max(0.5rem, env(safe-area-inset-bottom))
-            max(0.5rem, env(safe-area-inset-left));
-        }
-
-        .special-offer-dialog {
-          width: min(calc(100vw - 1rem), calc((100dvh - 1rem) * 0.8003));
-          max-height: calc(100dvh - 1rem);
-        }
-
-        .special-offer-dialog img { border-radius: 12px; }
-
-        .special-offer-close {
-          top: 0.5rem;
-          right: 0.5rem;
-          width: 48px;
-          height: 48px;
-        }
-
-        .footer-row {
-          flex-direction: column;
-          line-height: 1.6;
-        }
-
-        .a11y-fab {
-          right: max(12px, env(safe-area-inset-right));
-          bottom: max(12px, env(safe-area-inset-bottom));
-          min-width: 46px;
-          min-height: 46px;
-        }
+      @media (max-width: 600px) {
+        .container { width: min(100% - 1.25rem, var(--container)); }
+        .header-inner { min-height: 62px; }
+        .brand img { width: 104px; height: 48px; }
+        .header-call { min-height: 44px; font-size: 0.92rem; padding-inline: 0.85rem; }
+        .hero-media { min-height: 64svh; }
+        .hero-copy h1 { font-size: clamp(3rem, 15vw, 4.5rem); }
+        .section { padding-block: var(--space-6); }
+        .section-head { gap: var(--space-3); margin-bottom: var(--space-4); }
+        .section-head h2 { font-size: clamp(2.7rem, 14vw, 4.2rem); }
+        .program { padding: var(--space-4) 0; }
+        .schedule-table th, .schedule-table td { display: block; width: 100%; padding: 0.65rem 0; text-align: left; }
+        .schedule-table td { padding-top: 0; }
+        .reel-panel, .reel-video { min-height: 72svh; }
+        .special-offer-dialog { width: min(100%, calc((100dvh - 1.5rem) * 0.8003)); }
       }
 
-      @keyframes drift {
-        from {
-          transform: translateY(0);
-        }
-        to {
-          transform: translateY(7px);
-        }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       }
-
-      @keyframes dojoFloat {
-        from {
-          transform: translate3d(0, 0, 0) scale(1);
-        }
-        to {
-          transform: translate3d(0, -14px, 0) scale(1.02);
-        }
-      }
-
-      @keyframes dojoPan {
-        from {
-          transform: scale(1.04) translate3d(0, 0, 0);
-        }
-        to {
-          transform: scale(1.08) translate3d(-1.5%, -1%, 0);
-        }
-      }
-
-      @keyframes tkdDrift {
-        from {
-          transform: translate3d(0, 0, 0) scale(1);
-        }
-        to {
-          transform: translate3d(-4%, -2%, 0) scale(1.05);
-        }
-      }
-
-      @keyframes orbFloat {
-        0%,
-        100% {
-          transform: translateY(0) translateX(0);
-        }
-        50% {
-          transform: translateY(-10px) translateX(6px);
-        }
-      }
-
-      @keyframes badgeFloat {
-        0%,
-        100% {
-          transform: translateY(0) translateX(0);
-        }
-        50% {
-          transform: translateY(-4px) translateX(2px);
-        }
-      }
-
-      @keyframes iconFloat {
-        0%,
-        100% {
-          transform: translateY(0) scale(1);
-        }
-        50% {
-          transform: translateY(-8px) scale(1.02);
-        }
-      }
-
-      @keyframes iconSpin {
-        0% {
-          transform: rotate(-3deg);
-        }
-        50% {
-          transform: rotate(3deg);
-        }
-        100% {
-          transform: rotate(-3deg);
-        }
-      }
+      html.a11y-reduce-motion { scroll-behavior: auto; }
+      html.a11y-reduce-motion *, html.a11y-reduce-motion *::before, html.a11y-reduce-motion *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
     </style>
   </head>
   <body>
-    <a class="skip-link" href="#home">Skip to content</a>
-    <div class="cursor-glow" aria-hidden="true"></div>
-    <div class="dojo-bg" aria-hidden="true"></div>
-    <div class="grain"></div>
+    <a class="skip-link" href="#home">Skip to main content</a>
 
-    <div class="special-offer-modal" id="specialOfferModal" aria-hidden="true">
-      <div class="special-offer-dialog" role="dialog" aria-modal="true" aria-label="One-week martial arts special offer">
-        <button class="special-offer-close" id="specialOfferClose" type="button" aria-label="Close special offer">×</button>
-        <img
-          src="assets/photos/one-week-special-offer.webp"
-          alt="OCMA special offer: one week of martial arts classes for $20. Call 949-887-7487. Focus Dance Center, 4746 Barranca Parkway, Irvine, California 92604."
-        />
-      </div>
-    </div>
-
-    <header class="topbar">
-      <div class="wrap topbar-inner">
+    <header class="site-header">
+      <div class="container header-inner">
         <a class="brand" href="#home" aria-label="OCMA Martial Arts home">
-          <div class="brand-logo" aria-hidden="true">
-            <img src="assets/branding/ocma.png" alt="" />
-          </div>
+          <img src="assets/branding/ocma.png" width="286" height="160" alt="OCMA Martial Arts" />
         </a>
-          <nav class="top-nav">
-            <a href="#program">Programs</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-            <a href="#location">Location</a>
-            <a href="#trial">Trial</a>
-          </nav>
-          <a class="mobile-call" href="tel:9498877487" aria-label="Call OCMA at 949-887-7487">Call Now</a>
-        </div>
-      </header>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#program">Programs</a>
+          <a href="#about">Instructor</a>
+          <a href="#location">Schedule and location</a>
+          <a href="#reels">Videos</a>
+          <a href="#contact">Contact</a>
+          <a href="#trial">Trial</a>
+        </nav>
+        <a class="button button-primary header-call" href="tel:9498877487">Call now</a>
+      </div>
+    </header>
 
-    <main>
-      <section class="hero" id="home">
-        <div class="wrap hero-stage">
-          <div class="hero-content">
-            <div class="hero-copy reveal">
-            <span class="eyebrow">OCMA STYLE · IRVINE, CA</span>
-            <h1>
-              <span>Build</span>
-              <span class="accent">Confidence</span>
-              <span>on the Mat</span>
-            </h1>
-            <p>
-              Train with purpose, discipline, and real-world confidence.
-            </p>
-            <div class="hero-actions">
-              <a class="btn primary" href="#trial">Start a Trial</a>
-              <a class="btn secondary" href="#program">Programs</a>
-            </div>
-            <div class="hero-trust">
-              <span>Kids & Adults</span>
-              <span>Confidence First</span>
-              <span>Free Trial Ready</span>
-              <span>Black. White. Red.</span>
-            </div>
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media">
+          <img src="assets/photos/hero.webp" width="1200" height="1600" loading="eager" decoding="sync" fetchpriority="high" alt="A young OCMA martial arts student practicing a high kick with an instructor" />
+          <div class="hero-copy">
+            <h1 id="hero-title"><span>Build</span><span>confidence</span><span>on the mat</span></h1>
+            <p>Martial arts training for children and adults in Irvine, California.</p>
           </div>
-            <div class="hero-video-card reveal" aria-label="Featured training video">
-              <video autoplay muted loop playsinline poster="assets/photos/hero.jpg">
-                <source src="assets/videos/hero.mov" type="video/quicktime" />
-                <source src="assets/videos/hero-video.m4v" type="video/mp4" />
-              </video>
+        </div>
+        <div class="hero-form-wrap" id="trial">
+          <h2>Book a trial</h2>
+          <p>Share your information and OCMA will help you choose the right class.</p>
+          <form class="trial-form" id="trialLeadForm" action="https://formsubmit.co/OCMAIrvine@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="OCMA Website Trial Request" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <div class="field">
+              <label for="trial-name">Your name</label>
+              <input id="trial-name" name="name" type="text" autocomplete="name" required />
             </div>
-            <aside class="hero-panel reveal">
-              <h3><span class="accent">Start</span> Here</h3>
-              <p>Pick your program and book your first lesson in under a minute.</p>
-              <div class="lead-form" id="trial">
-                <h4>Book a Trial</h4>
-                <form class="row" id="trialLeadForm" action="https://formsubmit.co/OCMAIrvine@gmail.com" method="POST">
-              <input type="hidden" name="_subject" value="OCMA Website Trial Request" />
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_template" value="table" />
-              <label class="sr-only" for="trial-name">Your name</label>
-              <input id="trial-name" name="name" type="text" placeholder="Your name" required />
-              <label class="sr-only" for="trial-phone">Phone number</label>
-              <input id="trial-phone" name="phone" type="tel" placeholder="Phone number" required />
-              <label class="sr-only" for="trial-email">Email address</label>
-              <input id="trial-email" name="email" type="email" placeholder="Email address" required />
-              <label class="sr-only" for="trial-program">Choose a program</label>
+            <div class="field">
+              <label for="trial-phone">Phone number</label>
+              <input id="trial-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+            </div>
+            <div class="field">
+              <label for="trial-email">Email address</label>
+              <input id="trial-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="trial-program">Program</label>
               <select id="trial-program" name="program" required>
                 <option value="" disabled selected>Choose a program</option>
                 <option value="Children">Children</option>
                 <option value="Adults">Adults</option>
-                <option value="Self Defense">Self Defense</option>
+                <option value="Self Defense">Self defense</option>
               </select>
-              <button type="submit" aria-label="Get started with a trial">Get Started</button>
-                </form>
-              </div>
-            </aside>
-          </div>
+            </div>
+            <button class="button button-primary" type="submit">Request a trial</button>
+          </form>
+          <p class="trial-note">Questions? Call <a href="tel:9498877487">949-887-7487</a>.</p>
         </div>
       </section>
 
-      <section id="program">
-        <div class="wrap">
-          <h2 class="section-title">Our <span class="accent">Programs</span></h2>
-          <p class="intro">
-            We kept the proven conversion pattern: a focused intro, clear path to action, and simple service cards.
-            The result is direct and premium while staying easy to understand.
-          </p>
-          <div class="card-grid">
-            <article class="card reveal">
-              <div class="card-media">
-                <img src="assets/photos/program-1.jpg" alt="Children martial arts training" />
-              </div>
-              <h4><span class="accent">Children</span></h4>
-              <p>A structured path for ages 3-12 to build discipline, focus, and social confidence.</p>
+      <section class="section" id="program" aria-labelledby="program-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="program-title">Martial arts programs</h2>
+            <p>Choose structured training for children, adults, or practical self defense.</p>
+          </header>
+          <div class="program-grid">
+            <article class="program">
+              <h3>Children</h3>
+              <p>Training for ages 3 to 12 that builds discipline, focus, and confidence.</p>
             </article>
-            <article class="card reveal">
-              <div class="card-media">
-                <img src="assets/photos/about.jpg" alt="Adult martial arts training" />
-              </div>
-              <h4><span class="accent">Adults</span></h4>
-              <p>High-intensity fitness and practical training for busy adults who want functional progress.</p>
+            <article class="program">
+              <h3>Adults</h3>
+              <p>High-energy fitness and practical martial arts training for busy adults.</p>
             </article>
-            <article class="card reveal">
-              <div class="card-media">
-                <img src="assets/photos/program-3.jpg" alt="Self defense martial arts training" />
-              </div>
-              <h4><span class="accent">Self Defense</span></h4>
-              <p>Practical, modern techniques designed for real-world safety and mindset readiness.</p>
-            </article>
-          </div>
-          <div class="offer-mini-grid reveal" aria-label="Trial offers">
-            <article class="offer-mini">
-              <p class="offer-mini-kicker">Adult Trial Offer</p>
-              <h3>Train Strong</h3>
-              <p class="offer-mini-copy">2 Weeks of Classes</p>
-              <ul class="offer-mini-list">
-                <li>Fun group lessons</li>
-                <li>Build life long change</li>
-                <li>Evaluate our program with confidence</li>
-              </ul>
-              <div class="offer-mini-footer">
-                <p class="offer-mini-price">$20</p>
-                <span class="offer-mini-tag">Adult</span>
-              </div>
-            </article>
-            <article class="offer-mini">
-              <p class="offer-mini-kicker">Children's Trial Offer</p>
-              <h3>Build Early Confidence</h3>
-              <p class="offer-mini-copy">2 Weeks of Classes</p>
-              <ul class="offer-mini-list">
-                <li>Fun group lessons</li>
-                <li>Build confidence early</li>
-                <li>See our program in action</li>
-              </ul>
-              <div class="offer-mini-footer">
-                <p class="offer-mini-price">$20</p>
-                <span class="offer-mini-tag">Kids</span>
-              </div>
-            </article>
-          </div>
-          <div class="steps reveal">
-            <div class="steps-head">
-              <h3>Getting Started Is Easy!</h3>
-            </div>
-            <div class="steps-grid">
-              <article class="step-card">
-                <div class="step-num">01</div>
-                <div class="step-icon" aria-hidden="true"></div>
-                <h4>Redeem</h4>
-                <p>Choose one of our exclusive web offers and get started with confidence.</p>
-              </article>
-              <article class="step-card">
-                <div class="step-num">02</div>
-                <div class="step-icon" aria-hidden="true"></div>
-                <h4>Schedule</h4>
-                <p>Book your first lesson and pick the program that fits your goals.</p>
-              </article>
-              <article class="step-card">
-                <div class="step-num">03</div>
-                <div class="step-icon" aria-hidden="true"></div>
-                <h4>Begin</h4>
-                <p>Step onto the mat and start your martial arts journey with purpose.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="about">
-        <div class="wrap">
-          <h2 class="section-title">Instructor <span class="accent">Story</span></h2>
-          <div class="story reveal">
-            <div class="story-media">
-              <img src="assets/photos/instructor.jpg" alt="Master Kim portrait" />
-            </div>
-            <div>
-            <p>
-              I am a 4th Degree Black Belt in Taekwondo with over 16 years of martial arts training and experience.
-              I am passionate about helping students grow both on and off the mat, and I bring high energy, enthusiasm, and a positive
-              attitude to every class I teach.
-            </p>
-            <p>
-              I am known for my fun, energetic, and friendly teaching style, creating an engaging learning environment where students
-              feel motivated, supported, and excited to challenge themselves. I believe that martial arts is about much more than
-              kicking and punching - it’s about building confidence, developing character, and learning valuable life skills that
-              students can carry with them every day.
-            </p>
-            <p>
-              My focus is on teaching self-defense, honesty, respect, discipline, and strong listening skills while helping students
-              develop the confidence to overcome obstacles and achieve their goals. Whether I am working with young beginners or
-              advanced students, I am dedicated to helping each individual reach their full potential.
-            </p>
-            <p>
-              Through my passion for Taekwondo and commitment to my students, I strive to make every class a positive experience that
-              inspires growth, perseverance, and success both inside and outside the dojang.
-            </p>
-            <p class="owner"><span class="accent">MASTER KIM</span> · Founder</p>
-            </div>
-          </div>
-          <div class="gallery reveal">
-            <div class="gallery-item"><img src="assets/photos/gallery-1.jpg" alt="Martial arts photo gallery one" /></div>
-            <div class="gallery-item"><img src="assets/photos/gallery-2.jpg" alt="Martial arts photo gallery two" /></div>
-            <div class="gallery-item"><img src="assets/photos/program-2.jpg" alt="Martial arts photo gallery three" /></div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div class="wrap">
-          <h2 class="section-title">Why <span class="accent">Parents Choose Us</span></h2>
-          <div class="trust">
-            <div class="stat">
-              <h3><span class="accent">24/7</span></h3>
-              <p>CONSULT READY</p>
-            </div>
-            <div class="stat">
-              <h3><span class="accent">100%</span></h3>
-              <p>MONOCHROME + RED</p>
-            </div>
-            <div class="stat">
-              <h3><span class="accent">Fast</span></h3>
-              <p>TRIAL FLOW</p>
-            </div>
-            <div class="stat">
-              <h3><span class="accent">Clear</span></h3>
-              <p>STEP FORM</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="reviews">
-        <div class="wrap">
-          <div class="reviews-head">
-            <div>
-              <h2 class="section-title">Family <span class="accent">Praise</span></h2>
-            </div>
-          </div>
-          <div class="review-grid">
-            <article class="review-card reveal">
-              <div class="review-stars">★★★★★</div>
-              <p>Parents consistently mention supportive instructors, helpful communication, and a welcoming atmosphere for kids.</p>
-              <div class="review-meta">Family-focused training</div>
-            </article>
-            <article class="review-card reveal">
-              <div class="review-stars">★★★★★</div>
-              <p>Students are praised for learning discipline, respect, and real martial arts skills while staying excited to come back.</p>
-              <div class="review-meta">Character + skills</div>
-            </article>
-            <article class="review-card reveal">
-              <div class="review-stars">★★★★★</div>
-              <p>The studio is described as dedicated, friendly, and positive, with teachers who make classes feel motivating and fun.</p>
-              <div class="review-meta">Positive studio culture</div>
+            <article class="program">
+              <h3>Self defense</h3>
+              <p>Modern techniques designed to strengthen real-world safety and awareness.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="schedule">
-        <div class="wrap">
-          <h2 class="section-title">Temporary <span class="accent">Class Schedule</span></h2>
-          <div class="schedule-wrap">
-            <div class="hours-card">
-              <div class="hours-head">Temporary Martial Arts Schedule</div>
-              <div class="hours-list">
-                <div class="hours-row"><strong>Tuesday &amp; Wednesday</strong><span>6:40–7:30 PM</span></div>
-                <div class="hours-row"><strong>Friday · Tigers (Ages 4–6) / Beginners</strong><span>4:40 PM</span></div>
-                <div class="hours-row"><strong>Friday · BBC / Leadership / Adults</strong><span>5:20 PM</span></div>
-                <div class="hours-row"><strong>Saturday · Tigers (Ages 4–6)</strong><span>9:00 AM</span></div>
-                <div class="hours-row"><strong>Saturday · Beginners / BBC</strong><span>9:30 AM</span></div>
-                <div class="hours-row"><strong>Saturday · Leadership / Adults</strong><span>10:10 AM</span></div>
-              </div>
-            </div>
-            <div class="hours-note">
-              <h3>Temporary Location</h3>
-              <p>
-                <strong>Focus Dance Center</strong><br />
-                4746 Barranca Parkway<br />
-                Irvine, CA 92604<br />
-                +1 (949) 887-7487<br /><br />
-                Thank you for your interest in OC ATA Martial Arts. We are always available to answer any questions
-                by phone, or you may use the form below and a representative will contact you within 24 hours.
-              </p>
-            </div>
+      <section class="section offer-band" aria-labelledby="offer-title">
+        <div class="container offer-grid">
+          <div class="offer-price">$20</div>
+          <div class="offer-copy">
+            <h2 id="offer-title">One week to try OCMA</h2>
+            <p>Children and adults can experience group lessons and evaluate the program before making a longer commitment.</p>
+            <a class="button button-secondary" href="#trial">Choose your program</a>
           </div>
         </div>
       </section>
 
-      <section id="location">
-        <div class="wrap">
-          <h2 class="section-title">Our <span class="accent">Temporary Location</span></h2>
-          <div class="location-wrap">
-            <div class="location-copy">
-              <p><strong>Address</strong></p>
-              <p id="addressText">Focus Dance Center<br />4746 Barranca Parkway<br />Irvine, CA 92604</p>
-              <p><strong>Phone</strong></p>
-              <p>+1 (949) 887-7487</p>
-              <p><strong>Email</strong></p>
-              <p>OCMAIrvine@gmail.com</p>
-              <p><strong>Class Schedule</strong></p>
-              <div class="hours-list" style="margin: 0.6rem 0 0; padding: 0.75rem 0 0.2rem; border-left: 1px solid rgba(255,255,255,0.12);">
-                <div class="hours-row"><strong>Tue &amp; Wed</strong><span>6:40–7:30 PM</span></div>
-                <div class="hours-row"><strong>Fri · Tigers (Ages 4–6) / Beginners</strong><span>4:40 PM</span></div>
-                <div class="hours-row"><strong>Fri · BBC / Leadership / Adults</strong><span>5:20 PM</span></div>
-                <div class="hours-row"><strong>Sat · Tigers (Ages 4–6)</strong><span>9:00 AM</span></div>
-                <div class="hours-row"><strong>Sat · Beginners / BBC</strong><span>9:30 AM</span></div>
-                <div class="hours-row"><strong>Sat · Leadership / Adults</strong><span>10:10 AM</span></div>
-              </div>
-              <button class="copy-address" id="copyAddressButton" type="button">Copy Address</button>
-              <div class="social-links" aria-label="Social links">
-                <a href="https://www.facebook.com/ocma.laderaranch/" target="_blank" rel="noreferrer">
-                  <svg class="fb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M13.5 22v-8h2.6l.4-3.1h-3V8.9c0-.9.3-1.5 1.6-1.5h1.6V4.7c-.3 0-1.4-.1-2.7-.1-2.7 0-4.4 1.6-4.4 4.6v1.7H7v3.1h2.6v8h3.9z"/>
-                  </svg>
-                  Facebook
-                </a>
+      <section class="section" id="location" aria-labelledby="schedule-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="schedule-title">Temporary class schedule</h2>
+            <p>Classes are currently held at Focus Dance Center in Irvine.</p>
+          </header>
+          <div class="schedule-layout">
+            <table class="schedule-table">
+              <tbody>
+                <tr><th scope="row">Tuesday and Wednesday</th><td>6:40 to 7:30 PM</td></tr>
+                <tr><th scope="row">Friday: Tigers ages 4 to 6 and beginners</th><td>4:40 PM</td></tr>
+                <tr><th scope="row">Friday: BBC, leadership, and adults</th><td>5:20 PM</td></tr>
+                <tr><th scope="row">Saturday: Tigers ages 4 to 6</th><td>9:00 AM</td></tr>
+                <tr><th scope="row">Saturday: Beginners and BBC</th><td>9:30 AM</td></tr>
+                <tr><th scope="row">Saturday: Leadership and adults</th><td>10:10 AM</td></tr>
+              </tbody>
+            </table>
+            <div class="location-card">
+              <h3>Focus Dance Center</h3>
+              <address id="addressText">4746 Barranca Parkway<br />Irvine, CA 92604</address>
+              <p><strong>Phone</strong><br /><a href="tel:9498877487">+1 (949) 887-7487</a></p>
+              <p><strong>Email</strong><br /><a href="mailto:OCMAIrvine@gmail.com">OCMAIrvine@gmail.com</a></p>
+              <div class="location-actions">
+                <button class="button button-secondary" id="copyAddressButton" type="button">Copy address</button>
+                <a class="button button-secondary" href="https://www.facebook.com/ocma.laderaranch/" target="_blank" rel="noopener noreferrer">Facebook</a>
               </div>
             </div>
-            <div class="map-frame">
-              <iframe
-                title="OCMA temporary location at Focus Dance Center"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                allowfullscreen
-                src="https://www.google.com/maps?q=Focus%20Dance%20Center%2C%204746%20Barranca%20Parkway%2C%20Irvine%2C%20CA%2092604&output=embed"
-              ></iframe>
-            </div>
+          </div>
+          <div class="map-frame">
+            <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="OCMA temporary location at Focus Dance Center" data-src="https://www.google.com/maps?q=4746+Barranca+Parkway,+Irvine,+CA+92604&output=embed"></iframe>
           </div>
         </div>
       </section>
 
-      <section id="reels" class="reels">
-        <div class="wrap">
-          <div class="reels-head">
-            <div>
-              <h2 class="section-title">Scroll <span class="accent">The Videos</span></h2>
-              <p>Swipe sideways to move through the clips like a reel.</p>
-            </div>
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <img src="assets/photos/instructor.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Master Kim, OCMA founder and fourth degree Taekwondo black belt" />
+          <div class="about-copy">
+            <h2 id="about-title">Train with Master Kim</h2>
+            <p>Master Kim is a fourth degree Taekwondo black belt with more than 16 years of martial arts training and experience. His teaching style is energetic, friendly, and focused on helping students grow on and off the mat.</p>
+            <p>Classes develop self defense, honesty, respect, discipline, listening skills, and the confidence to work through challenges.</p>
+            <ul class="about-facts">
+              <li><strong>Rank</strong><span>Fourth degree black belt</span></li>
+              <li><strong>Experience</strong><span>More than 16 years</span></li>
+              <li><strong>Focus</strong><span>Confidence, character, and practical skills</span></li>
+            </ul>
           </div>
+        </div>
+      </section>
 
-          <div class="reels-nav">
-            <button type="button" id="reelsPrev">Prev</button>
-            <button type="button" id="reelsNext">Next</button>
+      <section class="section reels" id="reels" aria-labelledby="reels-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="reels-title">Watch the training</h2>
+            <p>Videos load only when this section reaches your screen, keeping the first page view fast.</p>
+          </header>
+          <div class="reels-controls">
+            <button class="button button-secondary" type="button" id="reelsPrev">Previous</button>
+            <button class="button button-secondary" type="button" id="reelsNext">Next</button>
           </div>
-
           <div class="reels-track" id="reelsTrack">
-            <article class="reel-panel reveal">
-              <video class="reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/hero.jpg">
-                <source src="assets/videos/reel-1.m4v" type="video/mp4" />
-                <source src="assets/videos/reel-1.mov" type="video/quicktime" />
-              </video>
-              <div class="reel-copy">
-                <span class="reel-tag">01 / Training Energy</span>
-                <h3>Move with confidence.</h3>
-                <p>High-energy practice moments that set the tone for the entire page.</p>
-              </div>
+            <article class="reel-panel">
+              <video class="reel-video" muted loop playsinline preload="none" poster="assets/photos/video-posters/hero.webp"><source data-src="assets/videos/reel-1.m4v" type="video/mp4" /></video>
+              <div class="reel-copy"><h3>Move with confidence</h3><p>High-energy practice on the mat.</p></div>
             </article>
-
-            <article class="reel-panel reveal">
-              <video class="reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/program-1.jpg">
-                <source src="assets/videos/reel-2.m4v" type="video/mp4" />
-                <source src="assets/videos/reel-2.mov" type="video/quicktime" />
-              </video>
-              <div class="reel-copy">
-                <span class="reel-tag">02 / Focus & Discipline</span>
-                <h3>Build strong habits.</h3>
-                <p>Use the second clip to shift the mood from power into form and control.</p>
-              </div>
+            <article class="reel-panel">
+              <video class="reel-video" muted loop playsinline preload="none" poster="assets/photos/video-posters/program-1.webp"><source data-src="assets/videos/reel-2.m4v" type="video/mp4" /></video>
+              <div class="reel-copy"><h3>Build strong habits</h3><p>Technique, control, and steady progress.</p></div>
             </article>
-
-            <article class="reel-panel reveal">
-              <video class="reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/program-2.jpg">
-                <source src="assets/videos/reel-3.m4v" type="video/mp4" />
-                <source src="assets/videos/reel-3.mov" type="video/quicktime" />
-              </video>
-              <div class="reel-copy">
-                <span class="reel-tag">03 / Community</span>
-                <h3>Train together.</h3>
-                <p>Bring in the social side of the dojang with a more human, welcoming frame.</p>
-              </div>
+            <article class="reel-panel">
+              <video class="reel-video" muted loop playsinline preload="none" poster="assets/photos/video-posters/program-2.webp"><source data-src="assets/videos/reel-3.m4v" type="video/mp4" /></video>
+              <div class="reel-copy"><h3>Train together</h3><p>A welcoming place to learn and grow.</p></div>
             </article>
-
-            <article class="reel-panel reveal">
-              <video class="reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/about.jpg">
-                <source src="assets/videos/reel-4.m4v" type="video/mp4" />
-                <source src="assets/videos/reel-4.mov" type="video/quicktime" />
-              </video>
-              <div class="reel-copy">
-                <span class="reel-tag">04 / Coaching</span>
-                <h3>Learn from the best.</h3>
-                <p>Show the instructor side and let the story feel personal and trustworthy.</p>
-              </div>
+            <article class="reel-panel">
+              <video class="reel-video" muted loop playsinline preload="none" poster="assets/photos/video-posters/about.webp"><source data-src="assets/videos/reel-4.m4v" type="video/mp4" /></video>
+              <div class="reel-copy"><h3>Learn with purpose</h3><p>Clear guidance for every level.</p></div>
             </article>
-
-            <article class="reel-panel reveal">
-              <video class="reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/gallery-1.jpg">
-                <source src="assets/videos/reel-5.m4v" type="video/mp4" />
-                <source src="assets/videos/reel-5.mov" type="video/quicktime" />
-              </video>
-              <div class="reel-copy">
-                <span class="reel-tag">05 / Finish Strong</span>
-                <h3>Leave inspired.</h3>
-                <p>Close the sequence with motion, energy, and a final emotional lift.</p>
-              </div>
+            <article class="reel-panel">
+              <video class="reel-video" muted loop playsinline preload="none" poster="assets/photos/video-posters/gallery-1.webp"><source data-src="assets/videos/reel-5.m4v" type="video/mp4" /></video>
+              <div class="reel-copy"><h3>Leave inspired</h3><p>Practice that builds momentum.</p></div>
             </article>
           </div>
         </div>
       </section>
     </main>
 
-    <footer id="contact">
-      <div class="wrap footer-row">
-        <p>© 2026 TAEKWON DOJANG. All Rights Reserved.</p>
-        <p>OCMAIrvine@gmail.com | +1 (949) 887-7487</p>
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div class="footer-mark">OCMA Martial Arts</div>
+        <div class="footer-contact">
+          <p>Focus Dance Center<br />4746 Barranca Parkway<br />Irvine, CA 92604</p>
+          <p><a href="tel:9498877487">+1 (949) 887-7487</a><br /><a href="mailto:OCMAIrvine@gmail.com">OCMAIrvine@gmail.com</a></p>
+          <p>© 2026 OCMA Martial Arts</p>
+        </div>
       </div>
     </footer>
 
-    <button class="a11y-fab" id="a11yToggle" type="button" aria-expanded="false" aria-controls="a11yPanel">
-      ♿
+    <div class="special-offer-modal" id="specialOfferModal" aria-hidden="true">
+      <div class="special-offer-dialog" role="dialog" aria-modal="true" aria-label="One week martial arts special offer">
+        <button class="special-offer-close" id="specialOfferClose" type="button" aria-label="Close special offer">×</button>
+        <img src="assets/photos/one-week-special-offer.webp" width="1122" height="1402" loading="lazy" decoding="async" fetchpriority="low" alt="OCMA special offer: one week of martial arts classes for $20. Call 949-887-7487." />
+      </div>
+    </div>
+
+    <button class="a11y-fab" id="a11yToggle" type="button" aria-expanded="false" aria-controls="a11yPanel" aria-label="Open accessibility options">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5ZM5 8.25h14v2h-4.8v3.1l3.1 7.15h-2.35L12 14.2l-2.95 6.3H6.7l3.1-7.15v-3.1H5v-2Z" /></svg>
     </button>
     <div class="a11y-panel" id="a11yPanel" aria-hidden="true">
-      <h3>Accessibility</h3>
+      <h2>Accessibility</h2>
       <div class="a11y-actions">
-        <button type="button" data-a11y="text">Text Size</button>
-        <button type="button" data-a11y="contrast">High Contrast</button>
-        <button type="button" data-a11y="motion">Reduce Motion</button>
+        <button type="button" data-a11y="text">Larger text</button>
+        <button type="button" data-a11y="contrast">High contrast</button>
+        <button type="button" data-a11y="motion">Reduce motion</button>
       </div>
     </div>
 
     <script>
       const specialOfferModal = document.getElementById('specialOfferModal');
       const specialOfferClose = document.getElementById('specialOfferClose');
-
       const closeSpecialOffer = () => {
         specialOfferModal.classList.remove('open');
         specialOfferModal.setAttribute('aria-hidden', 'true');
-        document.documentElement.classList.remove('modal-open');
         document.body.classList.remove('modal-open');
       };
-
-      setTimeout(() => {
+      window.setTimeout(() => {
         specialOfferModal.classList.add('open');
         specialOfferModal.setAttribute('aria-hidden', 'false');
-        document.documentElement.classList.add('modal-open');
         document.body.classList.add('modal-open');
         specialOfferClose.focus();
       }, 3000);
-
       specialOfferClose.addEventListener('click', closeSpecialOffer);
       specialOfferModal.addEventListener('click', (event) => {
         if (event.target === specialOfferModal) closeSpecialOffer();
@@ -2441,164 +612,71 @@
         if (event.key === 'Escape' && specialOfferModal.classList.contains('open')) closeSpecialOffer();
       });
 
-      const reveals = document.querySelectorAll('.reveal');
-      const onScroll = () => {
-        const marker = window.scrollY + window.innerHeight - 50;
-        reveals.forEach((el) => {
-          if (el.offsetTop < marker) {
-            el.classList.add('show');
-          }
-        });
-      };
-      window.addEventListener('scroll', onScroll);
-      onScroll();
-
-      const threeDSections = Array.from(document.querySelectorAll('main > section'));
-      threeDSections.forEach((section) => section.classList.add('is-3d'));
-
-      const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
-      let threeDFrame = 0;
-
-      const updateThreeD = () => {
-        threeDFrame = 0;
-        const viewportMid = window.innerHeight * 0.52;
-        threeDSections.forEach((section, index) => {
-          const rect = section.getBoundingClientRect();
-          const sectionMid = rect.top + rect.height / 2;
-          const distance = (sectionMid - viewportMid) / window.innerHeight;
-          const rotateX = clamp(distance * -18, -14, 14);
-          const translateY = clamp(distance * -70, -68, 68);
-          const scale = clamp(1 - Math.min(Math.abs(distance) * 0.07, 0.055), 0.945, 1);
-          const opacity = clamp(1 - Math.min(Math.abs(distance) * 0.16, 0.12), 0.88, 1);
-          section.style.transform = `translateY(${translateY}px) rotateX(${rotateX}deg) scale(${scale})`;
-          section.style.opacity = String(opacity);
-          section.style.zIndex = String(100 - index);
-        });
-      };
-
-      const requestThreeD = () => {
-        if (threeDFrame) return;
-        threeDFrame = requestAnimationFrame(updateThreeD);
-      };
-
-      window.addEventListener('scroll', requestThreeD, { passive: true });
-      window.addEventListener('resize', requestThreeD);
-      requestThreeD();
+      const copyButton = document.getElementById('copyAddressButton');
+      const addressText = document.getElementById('addressText');
+      copyButton.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(addressText.innerText.replace(/\n/g, ', '));
+          copyButton.textContent = 'Address copied';
+        } catch {
+          copyButton.textContent = '4746 Barranca Parkway';
+        }
+        window.setTimeout(() => { copyButton.textContent = 'Copy address'; }, 1800);
+      });
 
       const reelVideos = Array.from(document.querySelectorAll('.reel-video'));
-      const reelObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            const video = entry.target;
-            if (entry.isIntersecting) {
-              video.play().catch(() => {});
-            } else {
-              video.pause();
-            }
-          });
-        },
-        { threshold: 0.55 }
-      );
-
+      const reelObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const video = entry.target;
+          if (entry.isIntersecting) {
+            video.querySelectorAll('source[data-src]').forEach((source) => {
+              source.src = source.dataset.src;
+              source.removeAttribute('data-src');
+            });
+            if (video.readyState === 0) video.load();
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      }, { rootMargin: '120px 0px', threshold: 0.35 });
       reelVideos.forEach((video) => reelObserver.observe(video));
+
+      const mapFrame = document.querySelector('.map-frame iframe[data-src]');
+      const mapObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.src = entry.target.dataset.src;
+          entry.target.removeAttribute('data-src');
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: '400px 0px' });
+      mapObserver.observe(mapFrame);
 
       const reelsTrack = document.getElementById('reelsTrack');
       const reelsPrev = document.getElementById('reelsPrev');
       const reelsNext = document.getElementById('reelsNext');
       const reelCards = Array.from(document.querySelectorAll('.reel-panel'));
-
       const scrollReels = (direction) => {
-        if (!reelsTrack || reelCards.length === 0) return;
-        const cardWidth = reelCards[0].getBoundingClientRect().width + 16;
+        const cardWidth = reelCards[0].getBoundingClientRect().width + 14;
         reelsTrack.scrollBy({ left: direction * cardWidth, behavior: 'smooth' });
       };
-
-      reelsPrev?.addEventListener('click', () => scrollReels(-1));
-      reelsNext?.addEventListener('click', () => scrollReels(1));
-
-      const copyButton = document.getElementById('copyAddressButton');
-      const addressText = document.getElementById('addressText');
-      if (copyButton && addressText) {
-        copyButton.addEventListener('click', async () => {
-          try {
-            await navigator.clipboard.writeText(addressText.textContent || '');
-            copyButton.textContent = 'Copied!';
-            setTimeout(() => {
-              copyButton.textContent = 'Copy Address';
-            }, 1600);
-          } catch {
-            copyButton.textContent = 'Press Ctrl+C';
-            setTimeout(() => {
-              copyButton.textContent = 'Copy Address';
-            }, 1600);
-          }
-          });
-      }
-
-      const trialForm = document.getElementById('trial');
-      const trialEmail = document.getElementById('trial-email');
-      const trialProgram = document.getElementById('trial-program');
-
-      const root = document.documentElement;
-      let mouseX = 0;
-      let mouseY = 0;
-      let currentX = 0;
-      let currentY = 0;
-      let rafId = 0;
-
-      const tick = () => {
-        currentX += (mouseX - currentX) * 0.08;
-        currentY += (mouseY - currentY) * 0.08;
-        const tx = (currentX - window.innerWidth / 2) / 28;
-        const ty = (currentY - window.innerHeight / 2) / 28;
-        root.style.setProperty('--mx', `${currentX}px`);
-        root.style.setProperty('--my', `${currentY}px`);
-        root.style.setProperty('--tx', `${tx}px`);
-        root.style.setProperty('--ty', `${ty}px`);
-        rafId = requestAnimationFrame(tick);
-      };
-
-      window.addEventListener('pointermove', (event) => {
-        mouseX = event.clientX;
-        mouseY = event.clientY;
-      });
-
-      window.addEventListener('pointerleave', () => {
-        mouseX = window.innerWidth / 2;
-        mouseY = window.innerHeight / 3;
-      });
-
-      mouseX = window.innerWidth / 2;
-      mouseY = window.innerHeight / 3;
-      rafId = requestAnimationFrame(tick);
+      reelsPrev.addEventListener('click', () => scrollReels(-1));
+      reelsNext.addEventListener('click', () => scrollReels(1));
 
       const a11yToggle = document.getElementById('a11yToggle');
       const a11yPanel = document.getElementById('a11yPanel');
-      const a11yButtons = Array.from(document.querySelectorAll('[data-a11y]'));
-      const htmlEl = document.documentElement;
-      const a11yState = { text: false, contrast: false, motion: false };
-
-      const syncA11yButtons = () => {
-        a11yButtons.forEach((button) => {
-          const key = button.getAttribute('data-a11y');
-          button.classList.toggle('active', Boolean(a11yState[key]));
-        });
-      };
-
-      a11yToggle?.addEventListener('click', () => {
+      a11yToggle.addEventListener('click', () => {
         const open = a11yPanel.classList.toggle('open');
-        a11yToggle.setAttribute('aria-expanded', String(open));
         a11yPanel.setAttribute('aria-hidden', String(!open));
+        a11yToggle.setAttribute('aria-expanded', String(open));
       });
-
-      a11yButtons.forEach((button) => {
+      document.querySelectorAll('[data-a11y]').forEach((button) => {
         button.addEventListener('click', () => {
-          const key = button.getAttribute('data-a11y');
-          a11yState[key] = !a11yState[key];
-          htmlEl.classList.toggle('a11y-high-contrast', a11yState.contrast);
-          htmlEl.classList.toggle('a11y-reduce-motion', a11yState.motion);
-          htmlEl.style.setProperty('--a11y-scale', a11yState.text ? '1.08' : '1');
-          syncA11yButtons();
+          const type = button.dataset.a11y;
+          const className = type === 'text' ? 'a11y-large' : type === 'contrast' ? 'a11y-high-contrast' : 'a11y-reduce-motion';
+          const active = document.documentElement.classList.toggle(className);
+          button.classList.toggle('active', active);
         });
       });
     </script>

@@ -1,0 +1,42 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "marquee-hero",
+  "theme": "sport-brand-red",
+  "axes": [
+   "photo-led",
+   "booking-led",
+   "rule-based"
+  ],
+  "hero": "stage",
+  "nav": "bar",
+  "footer": "colophon",
+  "imagery": "real-ocma",
+  "photos": [
+   "hero",
+   "instructor",
+   "video-posters"
+  ],
+  "entry": "booking-form",
+  "fingerprint": "marquee-stage-form-rule-sheet-photo-colophon",
+  "sections": [
+   "hero-booking",
+   "programs",
+   "offer",
+   "schedule-location",
+   "instructor",
+   "videos",
+   "footer"
+  ],
+  "signature": "real training photo beside booking form",
+  "waived": [],
+  "prompt": "OCMA martial arts booking site for Irvine parents and adults",
+  "draw": "bebd88",
+  "review": "ship",
+  "performance": "Lighthouse 97",
+  "seo": "Lighthouse 100",
+  "date": "2026-12-08"
+ }
+]
